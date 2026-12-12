@@ -220,15 +220,7 @@ export function homePage({ chart, roster, meta, up }) {
 
   const body = `${hero(`<h1>Aniimo type effectiveness and weakness calculator</h1>
 <p class="lede">Pick an element pairing, or search any of the ${meta.counts.forms} Aniimo forms, and see exactly
-what hits it hardest — and what its own moves can hit back.</p>
-
-<div class="answer">
-<p><strong>Aniimo has nine elements:</strong> ${list(chart.order)}.</p>
-<p><strong>The multipliers are 1.6× (super effective), 1× (neutral) and 0.625× (resisted).</strong>
-Nothing is immune and nothing deals zero damage.</p>
-<p><strong>Against a dual-element Aniimo both matchups multiply</strong>, so the range widens to
-2.56× at best and 0.39× at worst.</p>
-</div>`)}
+what hits it hardest — and what its own moves can hit back.</p>`)}
 
 <main class="page page--narrow section">
 <section class="card">
