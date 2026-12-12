@@ -130,7 +130,13 @@ function parseForm(detail) {
     head: null, // filled in by images.mjs once the derived URL is verified
     gender: info.gender ?? [],
     weight: [info.weightMin, info.weightMax].filter((n) => typeof n === 'number' && n > 0),
-    forms: (d.morphologyList ?? []).filter((m) => m.visible).map((m) => m.currentMorphology),
+    // Each form carries its own region: since Season 2 a Breezy Plains Aniimo
+    // can list a Valley Form that only exists under the Whisperwake Isles path.
+    forms: (d.morphologyList ?? []).filter((m) => m.visible).map((m) => ({
+      morphology: m.currentMorphology,
+      entryId: m.entryId ?? sk.entryId,
+      countryId: m.countryId ?? null,
+    })),
     skills: unique,
   };
 }
@@ -144,6 +150,16 @@ async function fetchForm(client, path, name) {
   } catch {
     return null;
   }
+}
+
+// Try each region suffix in turn ('' = the bare, home-region path) and report
+// the one that worked, so a form's siblings can try it first.
+async function fetchFormIn(client, entryId, morphology, name, regionPaths) {
+  for (const regionPath of [...new Set(regionPaths)]) {
+    const form = await fetchForm(client, formPath(entryId, morphology, regionPath), name);
+    if (form) return { form, regionPath };
+  }
+  return null;
 }
 
 export async function scrapeWiki(client) {
@@ -160,33 +176,46 @@ export async function scrapeWiki(client) {
 
   const missing = [];
 
-  // Pass 1: the base form of each entry also tells us which other forms exist.
+  // Pass 1: each index entry's own form also tells us which other forms exist.
+  // That is the Basic Form for most, but not all: Season 2 Keepsakes are
+  // indexed by their Prismana Form and have no Basic Form page at all.
   // Try the bare path first (it serves the home region), then the regional one.
   const bases = await mapWithProgress(roster, 'base forms', async (entry) => {
     const { entryId: id, name, countryId } = entry.searchKey;
-    let regionPath = '';
-    let form = await fetchForm(client, formPath(id, 'Basic Form'), name);
-    if (!form && countryId) {
-      regionPath = `/${countryId}`;
-      form = await fetchForm(client, formPath(id, 'Basic Form', regionPath), name);
-    }
+    const morphology = entry.searchKey.currentMorphology || 'Basic Form';
+    const hit = await fetchFormIn(client, id, morphology, name, ['', countryId ? `/${countryId}` : '']);
     // Not fatal: aniimoguide still covers it, and validate() catches a real drop.
-    if (!form) { missing.push(`${name} (entry ${id}, region ${countryId})`); return null; }
-    return { ...form, regionPath, region: regionName.get(String(countryId)) ?? null };
+    if (!hit) { missing.push(`${name} ${morphology} (entry ${id}, region ${countryId})`); return null; }
+    return {
+      ...hit.form, regionPath: hit.regionPath, countryId,
+      region: regionName.get(String(countryId)) ?? null,
+    };
   });
 
-  // Pass 2: fetch every non-basic form discovered above.
-  const extra = [];
+  // Pass 2: fetch every other form discovered above. One form can be listed
+  // by several entries (an Aniimo indexed in two regions); fetch it once, from
+  // the entry in the form's own region if there is one. It keeps that entry's
+  // region either way, so it is listed (and numbered) next to its siblings.
+  const formId = (name, morphology) => `${name}::${morphology}`;
+  const have = new Set(bases.filter(Boolean).map((b) => formId(b.name, b.morphology)));
+  const extra = new Map();
   for (const base of bases) {
     if (!base) continue;
-    for (const form of base.forms) {
-      if (form !== 'Basic Form') extra.push({ base, form });
+    for (const f of base.forms) {
+      const key = formId(base.name, f.morphology);
+      if (have.has(key)) continue;
+      const prev = extra.get(key);
+      if (!prev || (prev.base.countryId !== f.countryId && base.countryId === f.countryId)) extra.set(key, { base, f });
     }
   }
-  const variants = await mapWithProgress(extra, 'variant forms', async ({ base, form }) => {
+  const variants = await mapWithProgress([...extra.values()], 'variant forms', async ({ base, f }) => {
+    // The form's page lives under its own region, which since Season 2 need
+    // not be the base form's. Try the base's working path first, as most do.
+    const own = f.countryId ? `/${f.countryId}` : '';
+    const paths = f.countryId === base.countryId ? [base.regionPath, own, ''] : ['', own];
+    const hit = await fetchFormIn(client, f.entryId, f.morphology, base.name, paths);
     // null: a listed form without its own page; not fatal
-    const v = await fetchForm(client, formPath(base.entryId, form, base.regionPath), base.name);
-    return v && { ...v, regionPath: base.regionPath, region: base.region };
+    return hit && { ...hit.form, regionPath: hit.regionPath, region: base.region };
   });
 
   return { forms: [...bases, ...variants].filter(Boolean), missing, regions: tags.map((t) => t.name) };

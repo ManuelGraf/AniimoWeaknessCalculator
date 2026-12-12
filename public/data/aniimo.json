@@ -259,6 +259,179 @@
   ]
  },
  {
+  "id": "flameruff-highland",
+  "name": "Flameruff",
+  "morphology": "Highland Form",
+  "number": "002",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "2",
+  "elements": [
+   "Fire",
+   "Earth"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Flameruffs living in the mountains have perfect camouflage and lava-coated claws for running in extremely hot areas.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1005201.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1005201.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1005201.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Scorching Flames",
+    "description": "Increases damage dealt to elementally countered targets by 25%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Kick",
+    "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 72,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Pebble Kick",
+    "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 40,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Bolt",
+    "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "flameruff-timberline",
+  "name": "Flameruff",
+  "morphology": "Timberline Form",
+  "number": "002",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "2",
+  "elements": [
+   "Fire"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Living in mountain forests, the golden tips of its dark fur stand out prominently, a display of its confidence and pride as a wolf pack leader.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1005204.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1005204.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1005204.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Scorching Flames",
+    "description": "Increases damage dealt to elementally countered targets by 25%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Kick",
+    "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 72,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Pebble Kick",
+    "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 40,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Bolt",
+    "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "scorchhowl",
   "name": "Scorchhowl",
   "morphology": "Basic Form",
@@ -9117,6 +9290,93 @@
   ]
  },
  {
+  "id": "somniwing-prismana",
+  "name": "Somniwing",
+  "morphology": "Prismana Form",
+  "number": "030",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "4",
+  "elements": [
+   "Wind",
+   "Grass"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "Their magnificent wings spread scales to help flowers grow and spread vitality wherever they fly.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10233.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10233.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1023300.mp4",
+  "skills": [
+   {
+    "name": "Energy Full",
+    "description": "Increases max EP by 10.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Hypnotic Spores",
+    "description": "On hit, puts the target into [Sleeping], increasing damage taken by the target by 25% and preventing action for 5s. Removed when the target takes damage. Ineffective against Grass-type Aniimo.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 28,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Energy Orb",
+    "description": "Charges and gathers Energy above the target, then drops it to strike the target. Hold the Skill button to charge. Every 0.6s, consumes 10 Energy to increase the skill damage, up to 4 times. Stages 1 to 5 deal damage equal to 1/2/3/4.5/6x Might, respectively.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ethereal Light Wave",
+    "description": "Sends a light wave forward, absorbing enemy projectiles and increasing EP recovery rate by 24% for teammates along its path for 20s.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of grass to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Butterfly Dance",
+    "description": "The Somniwing flies up and uses its power of rejuvenation, recovering 36 EP.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "eko",
   "name": "Eko",
   "morphology": "Basic Form",
@@ -9203,6 +9463,180 @@
   ]
  },
  {
+  "id": "eko-coastal",
+  "name": "Eko",
+  "morphology": "Coastal Form",
+  "number": "031",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Wind",
+   "Water"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Eko, living by the sea, love sailing with Idyllian crews. They groom their fur to look like little sailor uniforms and fit right in with the sailors.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044102.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1044102.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044102.mp4",
+  "skills": [
+   {
+    "name": "Judgment Storm",
+    "description": "When a skill applies a debuff to a target, increases the entire party’s Wind Elemental Boost by 16% for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Strike",
+    "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sonar Attack",
+    "description": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "eko-snowfield",
+  "name": "Eko",
+  "morphology": "Snowfield Form",
+  "number": "031",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Wind",
+   "Ice"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Eko, living in snowy areas, has thick, fluffy fur. It’s as cozy as pajamas on cold nights in the cave and keeps them warm when they fly into icy winds.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044101.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1044101.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044101.mp4",
+  "skills": [
+   {
+    "name": "Judgment Storm",
+    "description": "When a skill applies a debuff to a target, increases the entire party’s Wind Elemental Boost by 16% for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Strike",
+    "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sonar Attack",
+    "description": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "eklue",
   "name": "Eklue",
   "morphology": "Basic Form",
@@ -9222,6 +9656,357 @@
   "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10443.png",
   "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10443.png",
   "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044300.mp4",
+  "skills": [
+   {
+    "name": "Judgment Storm",
+    "description": "When a skill applies a debuff to a target, increases the entire party’s Wind Elemental Boost by 16% for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Detect Weakness",
+    "description": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Strike",
+    "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tactical Kick",
+    "description": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Swift Shadow Kick",
+    "description": "Dashes at the target and lands a backflip kick, dealing damage before leaping back to the starting position. Drains 15 Energy from the target.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Target Weakness",
+    "description": "Applies Weakness Mark to all targets within view range for 30s. Also reduces targets’ Wind Resistance by 20% for 30s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "eklue-coastal",
+  "name": "Eklue",
+  "morphology": "Coastal Form",
+  "number": "032",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Wind",
+   "Water"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Eklue that live by the sea often join Idyllian sailors on long voyages. Their wings are as tough as sails, and their compass-shaped tails help them find their way across open water.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044302.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1044302.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044302.mp4",
+  "skills": [
+   {
+    "name": "Judgment Storm",
+    "description": "When a skill applies a debuff to a target, increases the entire party’s Wind Elemental Boost by 16% for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Detect Weakness",
+    "description": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Strike",
+    "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tactical Kick",
+    "description": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Swift Shadow Kick",
+    "description": "Dashes at the target and lands a backflip kick, dealing damage before leaping back to the starting position. Drains 15 Energy from the target.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Target Weakness",
+    "description": "Applies Weakness Mark to all targets within view range for 30s. Also reduces targets’ Wind Resistance by 20% for 30s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "eklue-prismana",
+  "name": "Eklue",
+  "morphology": "Prismana Form",
+  "number": "032",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Dark",
+   "Wind"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Prismana energy sharpens Eklue’s senses until it can pick up the slightest movement. Its unusual tail tip helps it search a much wider area for clues.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044303.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044303.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044303.mp4",
+  "skills": [
+   {
+    "name": "Judgment Storm",
+    "description": "When a skill applies a debuff to a target, increases the entire party’s Wind Elemental Boost by 16% for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Detect Weakness",
+    "description": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Strike",
+    "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tactical Kick",
+    "description": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Arc Strike",
+    "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Swift Shadow Kick",
+    "description": "Dashes at the target and lands a backflip kick, dealing damage before leaping back to the starting position. Drains 15 Energy from the target.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Target Weakness",
+    "description": "Applies Weakness Mark to all targets within view range for 30s. Also reduces targets’ Wind Resistance by 20% for 30s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "eklue-snowfield",
+  "name": "Eklue",
+  "morphology": "Snowfield Form",
+  "number": "032",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Wind",
+   "Ice"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "In snowy areas, Eklue grow thick layers of fur that hang like a cape. The fur keeps them warm, so they can stay in the air and keep an eye out for clues even in rough weather.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1044301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044301.mp4",
   "skills": [
    {
     "name": "Judgment Storm",
@@ -11802,6 +12587,123 @@
   ]
  },
  {
+  "id": "glynsera-nighttime",
+  "name": "Glynsera",
+  "morphology": "Nighttime Form",
+  "number": "044",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Dark",
+   "Ice"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Arrogant hunters beneath the moon. The ice blade between their teeth gleams coldly in the night, sharp as condensed frost.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1013302.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1013302.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1013302.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Biting Wind",
+    "description": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Frost Tail Strike",
+    "description": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 60,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Boomerang Blade",
+    "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 39,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Prismana Slash",
+    "description": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Strikes",
+    "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Night Slash",
+    "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Tornado",
+    "description": "Turns into an icy tornado to continuously attack its targets.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 155,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of ice to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "bolty",
   "name": "Bolty",
   "morphology": "Basic Form",
@@ -12359,6 +13261,93 @@
   ]
  },
  {
+  "id": "squarrel-valley",
+  "name": "Squarrel",
+  "morphology": "Valley Form",
+  "number": "047",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Fire",
+   "Dark"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Over generations, Squarrel in the valley have evolved fur that helps them blend in. They carry little bags woven from leaves on their backs, where they stash the food they gather.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051101.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1051101.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051101.mp4",
+  "skills": [
+   {
+    "name": "Raging Fire",
+    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fruit Shot",
+    "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 38,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Windfruit Toss",
+    "description": "Hurls a Wind fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 60% less shields for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Heavy Tail Strike",
+    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shadow Fruit Shot",
+    "description": "Hurls a Dark fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 50% less healing for 20s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "squashel",
   "name": "Squashel",
   "morphology": "Basic Form",
@@ -12378,6 +13367,239 @@
   "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10512.png",
   "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10512.png",
   "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051200.mp4",
+  "skills": [
+   {
+    "name": "Raging Fire",
+    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shadow Fruit Shot",
+    "description": "Hurls a Dark fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 50% less healing for 20s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Windfruit Toss",
+    "description": "Hurls a Wind fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 60% less shields for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fruit Shot",
+    "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 38,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Heavy Tail Strike",
+    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Emberfruit Toss",
+    "description": "Hurl a Fire fruit that explodes on impact, marking nearby enemies with Fruit. It leaves a burning area that deals continuous damage and inflicts Fire Debuff.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 65,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Fist Barrage",
+    "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 85,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Rush",
+    "description": "Squashel’s tail sparks with fire, whipping up cascading flames from the ground to deal heavy damage to the target.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 209,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "squashel-prismana",
+  "name": "Squashel",
+  "morphology": "Prismana Form",
+  "number": "048",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Prismana energy sets Squashel’s twin tails ablaze. Its flaming fur sweeps back like a boxing champ’s cape, and every punch sends rainbow fire flying.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051203.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051203.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051203.mp4",
+  "skills": [
+   {
+    "name": "Raging Fire",
+    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shadow Fruit Shot",
+    "description": "Hurls a Dark fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 50% less healing for 20s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Windfruit Toss",
+    "description": "Hurls a Wind fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 60% less shields for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fruit Shot",
+    "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 38,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Heavy Tail Strike",
+    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Emberfruit Toss",
+    "description": "Hurl a Fire fruit that explodes on impact, marking nearby enemies with Fruit. It leaves a burning area that deals continuous damage and inflicts Fire Debuff.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 65,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Fist Barrage",
+    "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 85,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Rush",
+    "description": "Squashel’s tail sparks with fire, whipping up cascading flames from the ground to deal heavy damage to the target.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 209,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "squashel-valley",
+  "name": "Squashel",
+  "morphology": "Valley Form",
+  "number": "048",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire",
+   "Dark"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Over generations, Squashel in the valley have evolved fur that helps them blend in. They scoop up fruit with their tails until the woven leaf packs on their backs are bursting.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051201.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1051201.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051201.mp4",
   "skills": [
    {
     "name": "Raging Fire",
@@ -17191,6 +18413,240 @@
   ]
  },
  {
+  "id": "luminelle-prismana",
+  "name": "Luminelle",
+  "morphology": "Prismana Form",
+  "number": "079",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Lightning"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Prismatic energy strengthens the electrical organ on their head, allowing them to channel stored electricity into a gentle healing light that mends the wounds of their injured companions.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1014302.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1014302.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1014302.mp4",
+  "skills": [
+   {
+    "name": "Glow",
+    "description": "Emits light from above to illuminate surroundings.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Surge",
+    "description": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Healing Impact",
+    "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Swift Retreat",
+    "description": "Quickly retreats, leaving behind an electric jellyfish that uses Lightning Discharge that strike targets and slow them by 15% for 10s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 53,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Rush",
+    "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Discharge",
+    "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Surge",
+    "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 28%, and their BREAK efficiency increases by 16% for 20s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Self-Destruction",
+    "description": "Continuously increases its voltage and eventually triggers an explosion, dealing wide-area damage and creating an electric field underfoot. Inside the field, Lightning Elemental Boost increases by 20% for 30s.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 80,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of lightning to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "luminelle-rainfall",
+  "name": "Luminelle",
+  "morphology": "Rainfall Form",
+  "number": "079",
+  "region": "Breezy Plains",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Lightning",
+   "Water"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Their skin is extremely thin, and they rely heavily on moisture. Since their bodies hold so much water, even the slightest bump makes it seep from their eyes, leaving them looking like they’re always crying.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1014301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1014301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1014301.mp4",
+  "skills": [
+   {
+    "name": "Glow",
+    "description": "Emits light from above to illuminate surroundings.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Surge",
+    "description": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost for 20s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Healing Impact",
+    "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Swift Retreat",
+    "description": "Quickly retreats, leaving behind an electric jellyfish that uses Lightning Discharge that strike targets and slow them by 15% for 10s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 53,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Water Rush",
+    "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Discharge",
+    "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Surge",
+    "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 28%, and their BREAK efficiency increases by 16% for 20s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Self-Destruction",
+    "description": "Continuously increases its voltage and eventually triggers an explosion, dealing wide-area damage and creating an electric field underfoot. Inside the field, Lightning Elemental Boost increases by 20% for 30s.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 80,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of lightning to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "fahloo",
   "name": "Fahloo",
   "morphology": "Basic Form",
@@ -17439,6 +18895,1824 @@
     "section": "Innate Skills",
     "element": "Lightning",
     "power": 91,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "melloblum-prismana",
+  "name": "Melloblum",
+  "morphology": "Prismana Form",
+  "number": "035",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Grass"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Prismana transforms the pure white floral gown into a crystal-like skirt, shimmering with dazzling light as it sways. The thorns entwining the roses form a crown, each sharp point softened into a gentle protection.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1032402.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1032402.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1032402.mp4",
+  "skills": [
+   {
+    "name": "Phantom Opening",
+    "description": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thorny Blessing",
+    "description": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 25,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Healing Rose",
+    "description": "Summons a rose that explodes and applies Rose Mark to the target. Rose Mark blooms after the target takes 3 critical hits, healing all nearby allies for 5% of Melloblum's HP.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sparkling Rose",
+    "description": "Removes negative effects on the whole team and releases a Light element rose to track and attack the target. The skill has an additional 15% Crit Rate.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blasting Roses",
+    "description": "Releases petals that track and attack the target. This skill gains 35% extra Crit Rate.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of grass to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rose Garden",
+    "description": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage for 30s.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "glynsera-prismana",
+  "name": "Glynsera",
+  "morphology": "Prismana Form",
+  "number": "044",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Ice"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "The prismana turns the tips of their fur and the blades in their mouth red as a warning to other creatures.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1013301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1013301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1013301.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Biting Wind",
+    "description": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Frost Tail Strike",
+    "description": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 60,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Boomerang Blade",
+    "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 39,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Prismana Slash",
+    "description": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Strikes",
+    "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Night Slash",
+    "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Tornado",
+    "description": "Turns into an icy tornado to continuously attack its targets.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 155,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of ice to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "infergon-prismana",
+  "name": "Infergon",
+  "morphology": "Prismana Form",
+  "number": "067",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire",
+   "Wind"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Prismana causes Infergon’s Power of Fire to grow ever more violent, erupting from its armor as blazing violet flames, as if to reduce everything around it to ashes.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1002503.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1002503.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1002503.mp4",
+  "skills": [
+   {
+    "name": "Bilateral",
+    "description": "Enters Bilateral mode to see a different perspective.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Power of Fire",
+    "description": "Deals 30% extra damage to targets with more than 5 stacks of Fire Debuff.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fiery Charge",
+    "description": "Charges at the target to deal damage. If used while flying, dives at the target and stops flying. On hit, gains a shield equal to 5% of max HP for 10s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Flaming Claws",
+    "description": "Casts Flaming Claws at the target. A powerful claw strike can be cast again within 5s. Both 2 claw strikes can consume 2 stacks of [Fire Debuff] from the target to deal additional damage equal to 30% Might.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 45,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gale Charge",
+    "description": "Rushes toward the target, dealing Damage. If used while in Fly state, dives at the target and ends Fly. During the charge, reflects incoming Projectile attacks.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lava Breath",
+    "description": "Breathes fire forward, attacking targets and applying 8 stacks of [Fire Debuff].",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 62,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Hot Breath",
+    "description": "Breathes powerful Lava Breath from the air, dealing damage to all targets within a large area in front and applying 8 stacks of [Fire Debuff].",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 168,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "pouchwisp-prismana",
+  "name": "Pouchwisp",
+  "morphology": "Prismana Form",
+  "number": "090",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Dark"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "Prismatic Energy is drawn into Pouchwisp’s belly. As that abundant energy condenses into dazzling crystals, elegant gold patterns bloom across its body. Even the Pennywisps living on it glow with a brilliant golden radiance.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1063303.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1063303.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1063303.mp4",
+  "skills": [
+   {
+    "name": "The More, the Merrier",
+    "description": "During battle, each Dark-type Aniimo in the party increases the entire party’s Energy Regeneration Rate by 4%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "High-Roller Toss",
+    "description": "Throws a giant Pennywisp that explodes on hit, dealing AoE damage and applying [Charm] to nearby targets for 3s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Coin Boost",
+    "description": "Applies a [Pennywisp Mark] to the target for 20s. If the target is put in the Break state or defeated during that time, its [Pennywisp Mark] transfers to another nearby target and its duration refreshes, restoring 16 Energy to the applier. Can only trigger once every 15s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Showhand",
+    "description": "Throws a giant Coinwisp that explodes on hit, dealing AoE damage. The lower the target’s HP, the higher the damage, with bonus damage capped at 100% of Might.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 24,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Chilling Gale Toss",
+    "description": "Throws a giant Coinwisp that explodes on impact, dealing AoE damage and inflicting [Freeze] on targets for 2s. The lower a target's HP, the longer the effect lasts, up to 4s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gold-Siphon Nali",
+    "description": "Pulls in targets within a frontal fan-shaped area, then deals AoE damage and reduces their Movement Speed by 20% for 8s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 33,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Boulder Toss",
+    "description": "Throws a giant Coinwisp that explodes on impact, dealing AoE damage and inflicting [Lockdown] on targets for 7s. The lower a target's HP, the longer the effect lasts, up to 14s.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Attack",
+    "description": "Wields the power of Dark to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Dark",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Golden Patronage",
+    "description": "Throws out a Pennywisp to assist team members for 10s. During this time, applies [Pennywisp Mark] to the last target attacked by the team, and makes [Pennywisp Mark] restore an additional 3.2 Energy to the caster every second.",
+    "section": "Innate Skills",
+    "element": "Dark",
+    "power": 100,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "glameep-prismana",
+  "name": "Glameep",
+  "morphology": "Prismana Form",
+  "number": "092",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Dark",
+   "Grass"
+  ],
+  "roles": [
+   "heal"
+  ],
+  "description": "Prismana has transformed Glameep’s leaf-feathers into something clear and glass-like, while the golden branch on its head has grown into a crown, as if nature itself had chosen to bless it.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1058301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1058301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1058301.mp4",
+  "skills": [
+   {
+    "name": "Bubble Drift",
+    "description": "Blows a large floating bubble.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Bubble Energy",
+    "description": "After entering battle, restores 1 [Bubble Energy] every 4s, and restores 3 [Bubble Energy] each time your skills damage a target. After storing 10, enters the [Energy Full] state, enhancing your next skill.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Baa-Baa Leaf Shot",
+    "description": "Launches a Grass Orb at the target. On hit, reduces its 8%Grass Resistance for 20s. While in the [Energy Full] state, Grass-type Aniimo in your party deal 15% increased damage for 20s.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Baa-bble Wave",
+    "description": "Launches a bubble wave that deals damage to enemies hit, while also granting allies along its path a Shield worth 7.0% of the caster’s max HP for 10s. In the [Energy Full] state, the Shield value is increased to 14.0%.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 50,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Underflow Surge",
+    "description": "Fires a wave of bubbly water, damaging targets hit and siphoning 50% of the Shield value from every target along its path to gain a Shield that lasts 10s. While in the [Energy Full] state, the percentage of Shield siphoned increases to 80%.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 50,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blooming Drift",
+    "description": "Rides a bubble and releases healing pulses downward, healing all allies within the movable healing area. Restores 12% of the caster’s max HP over 6. In the [Energy Full] state, healing on Grass-type Aniimo is increased to 24%.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 0,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Baa-Baa Wind Bomb",
+    "description": "Launches a Wind Bomb at the target. On hit, reduces the target’s healing received by 44% for 20s. While in the [Energy Full] state, Grass-type Aniimo in your party deal 15% increased damage for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Leafwave Bubble",
+    "description": "Cleanses all debuffs from allies within range and restores HP to all allies within range. Over 2s, the caster recovers 21% of their max HP.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of grass to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "royalby-prismana",
+  "name": "Royalby",
+  "morphology": "Prismana Form",
+  "number": "104",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Wind"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "It feeds on nectar steeped in Prismana, while Prismana-dusted pollen drifts down from its crown. Graceful wings trail behind the queen, and its floral raiment, blooming in Prismana, shimmers with opulent radiance.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1061403.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1061403.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1061403.mp4",
+  "skills": [
+   {
+    "name": "Queen’s Protection",
+    "description": "Royalby restores 4 EP when casting a skill. When its own skill damages a target, it restores 2 EP.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Queen’s Blessing",
+    "description": "Restores HP to all allied Wind-type Aniimo. The amount restored equals 9% max HP of the caster. If [Queen’s Domain] is expanded, it applies to all allies’ Wind-type Aniimo within the domain.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 0,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Royal Pressure",
+    "description": "Expands [Queen’s Domain]. When the Wind-type Aniimo switched in uses a skill, it triggers the domain, dealing damage to targets within range. The trigger interval is no less than 0.5s, and the domain lasts 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 5,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Puffby Bomb",
+    "description": "Summons a Puffby to move forward. When it reaches the end of the skill path, it drops a Pollen Puff to deal damage and [Stun] the target for 1.5s. Cast the skill again to make it drop the Pollen Puff early.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Puff Lightshot",
+    "description": "Summons a Puffby to move forward. When it reaches the set distance, Puffby drops a Pollen Puff, dealing damage. In addition, within 20s, the target loses 10 EP upon Aniimo switch. Cast the skill again to drop the Pollen Puff early.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "All Shall Bow to the Crown",
+    "description": "Restores 8 Energy per second and links up to 5 targets within 4 meters. Reduces their Movement Speed by 35% and drains 8 Energy from each target per second. If a target remains within range after 3s, it takes damage and is Stunned3s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 100,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "jeburst-prismana",
+  "name": "Jeburst",
+  "morphology": "Prismana Form",
+  "number": "110",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Influenced by Prismatic Energy, Jeburst’s wings shift into tranquil, deep starry-sky hues. It beats its wings and flies against the current toward even higher peaks, leaping into the far end where the seas of stars converge.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1069301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1069301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1069301.mp4",
+  "skills": [
+   {
+    "name": "Turbo Boost",
+    "description": "Using a skill or Ultimate grants the caster 1 stack of [Turbo Boost], causing the next Basic Attack to deal an additional 65% damage and BREAK. Up to 2 stacks can exist at a time. Upon entering combat, Jeburst gains one Ultimate that costs no resources. This refreshes every 120s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Aqua Wing Spin",
+    "description": "Spins to slash surrounding targets and reduce their Water resistance by 15% for 20s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gale-Wing Spin",
+    "description": "Spins to slash nearby targets. Also reduces the target’s Energy by 5.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Darkwing Spin",
+    "description": "Spins to slash nearby targets, reducing the healing they receive by 70% for 15s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Waterfall Pool",
+    "description": "Channels water element and slams it into the ground, boosting BREAK Efficiency by 25% for20s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rushing Current Strike",
+    "description": "Launches skyward, then slams into the target with full force to deal one instance of damage. This skill can be activated mid-air.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Skyward Torrent",
+    "description": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 30,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "ekrim-prismana",
+  "name": "Ekrim",
+  "morphology": "Prismana Form",
+  "number": "111",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire",
+   "Dark"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Under the influence of iridescent energy, Ekrim grows razor-sharp bony spurs at its wing joints, and its tail-tip turns into a scythe-like blade. It darts through the night at will, snatching every hidden treasure from the shadows.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044403.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044403.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1044403.mp4",
+  "skills": [
+   {
+    "name": "Heart Spike",
+    "description": "Landing a CRIT grants 1 stack of [Shadow]. Accumulating 8 stacks of [Shadow] turns the next Basic Attack into an enhanced Tail Hook attack, dealing damage equal to 45 Might to the locked-on target and restoring 3% of the caster’s lost HP.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shadow Wing Slash",
+    "description": "Dashes toward the target and slashes with the wings to deal damage. Increases the caster’s Crit Rate by 35% for 20s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 50,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shadow Avatar",
+    "description": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 104,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Guilty Hook",
+    "description": "Launches a Hookshot to damage targets in a frontal cone. Then retracts the Hookshot to damage them again and pulls non-Alpha targets in front of the caster.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 73,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Flamewing Slash",
+    "description": "Quickly charges toward the target, dealing damage with wing slashes, and applies [Lockdown] on hit, lasting 20s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 15,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Honor Among Thieves",
+    "description": "Dives and surges behind the target to deal wide-area damage. Steals 20% BREAK Efficiency from the target for 20s.",
+    "section": "Innate Skills",
+    "element": "Dark",
+    "power": 130,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of darkness to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Dark",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "irisalis-prismana",
+  "name": "Irisalis",
+  "morphology": "Prismana Form",
+  "number": "10001",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "4",
+  "elements": [
+   "Grass"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "They absorb the world’s colors as floral raiment, bringing colorful vitality to nature. If petals wither, they can bloom again by returning to the earth’s embrace.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10213.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10213.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1021300.mp4",
+  "skills": [
+   {
+    "name": "Bloom Cluster",
+    "description": "When casting Whirling Blossom Rain or landing the final hit of a basic attack, all Irisalis clones fire floral beams at the target, each with 15 Might. If an Irisalis clone’s attack hits, this Aniimo gains 1 Dance Power. After accumulating 9 Dance Power, the next skill cast costs 50% less EP. When Fainted, it turns back into a flower and blooms again, restoring vitality. Can trigger once every 180s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Whirling Blossom Rain",
+    "description": "Spins and dashes in the chosen direction, firing multiple homing bolts in succession. Also activates all Iris clones to fire floral light beams.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Irisalis Shadow",
+    "description": "After Iris Shot hits a target, summons 1 Iris Clone for 30s. The clone immediately fires a Floral Gleam Beam at the target. Casting the skill again resets the clones.",
+    "section": "Combat Skills",
+    "element": "Grass",
+    "power": 90,
+    "cost": 40,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Florae Descent",
+    "description": "Condenses energy into a massive phantom that dives down and slams into the ground, dealing area damage and leaving 1 Irisalis clone that lasts 30s. This clone can coexist with the clone summoned by Irisalis Shadow. Recasting the Ultimate resets the clone.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 240,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of grass to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Grass",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "dazmand",
+  "name": "Dazmand",
+  "morphology": "Basic Form",
+  "number": "10002",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Lightning"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "They have flexible limbs and love to show off their flashy kicks to anyone watching. They wear their shed skin over their heads like a cool hood.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10474.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10474.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1047400.mp4",
+  "skills": [
+   {
+    "name": "Spotlight Moment",
+    "description": "The first skill this Aniimo uses within 5s of entering battle does not consume EP. Cooldown: 15s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Break",
+    "description": "Attacks the targets while break dancing.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 54,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunder Sweep",
+    "description": "Performs a rapid spinning kick, dealing area damage and pulling in nearby targets in front of the user. Increases the entire team’s CRIT Rate for Lightning damage by 20% for 20s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 80,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Electricity Shock",
+    "description": "Curls into a ball and dashes at the target, dealing damage and applying 5 stacks of Lightning Debuff. If the target has more than 5 stacks of Lightning Debuff after being hit, applies [Paralysis] for 5s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 40,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of lightning to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Storm",
+    "description": "Spins upside down on its head at high speed, creating a massive lightning storm. During the skill, deals 12 hits of damage to targets in range, and each hit applies 1 stack of [Lightning Debuff]. The user can move while casting.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 150,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "fulmintis",
+  "name": "Fulmintis",
+  "morphology": "Basic Form",
+  "number": "10003",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Lightning"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Evolved from a Wisptis with broken forelimbs absorbing the power of lightning. The reshaped reverse blades are incredibly sharp and flash with dazzling electric light.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10033.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10033.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1003300.mp4",
+  "skills": [
+   {
+    "name": "Cloak",
+    "description": "Enter Cloak state.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Electro Stash",
+    "description": "Restores 4 EP when a skill lands a critical hit.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Blade Storm",
+    "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 35,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Blade Impact",
+    "description": "Hold to enter Aim Mode and fire two Electric Blade Shock Waves. Critical hits inflict [Paralysis] on the target for 6s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Enhanced Lightning Blade",
+    "description": "Enhances the blade, increasing skill Crit Rate by 35% for 20s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Enhanced Light Blade",
+    "description": "Grants the blade Light Elemental Boost, increasing skill Crit Rate by 35% for 20s.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunder Lance",
+    "description": "Deals multiple hits to targets in a straight line. Targets hit will be [paralyzed] for 3s.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 180,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "fulmintis-prismana",
+  "name": "Fulmintis",
+  "morphology": "Prismana Form",
+  "number": "10003",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Lightning"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Prismana energy gives Fulmintis a fresh burst of power, turning it into a red blur on the battlefield. This time, it’s not looking back!",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1003305.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1003305.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1003305.mp4",
+  "skills": [
+   {
+    "name": "Cloak",
+    "description": "Enter Cloak state.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Electro Stash",
+    "description": "Restores 4 EP when a skill lands a critical hit.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Blade Storm",
+    "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 35,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Blade Impact",
+    "description": "Hold to enter Aim Mode and fire two Electric Blade Shock Waves. Critical hits inflict [Paralysis] on the target for 6s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 45,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Enhanced Lightning Blade",
+    "description": "Enhances the blade, increasing skill Crit Rate by 35% for 20s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Enhanced Light Blade",
+    "description": "Grants the blade Light Elemental Boost, increasing skill Crit Rate by 35% for 20s.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunder Lance",
+    "description": "Deals multiple hits to targets in a straight line. Targets hit will be [paralyzed] for 3s.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 180,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "hoptail",
+  "name": "Hoptail",
+  "morphology": "Basic Form",
+  "number": "10004",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Wind",
+   "Lightning"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "They use their special fur to capture charged particles in the air to produce and store electricity.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10223.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10223.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1022300.mp4",
+  "skills": [
+   {
+    "name": "High Jump",
+    "description": "Allows you to perform a higher jump.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Elastic Potential",
+    "description": "After entering combat, each time Hoptail hits a target with a tail attack or bounces, it gains 1 stack of [Bounce]. At 4 stacks of [Bounce], it gains the [Bounce Burst] state, empowering its skills.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Hop Dash",
+    "description": "Gathers lightning power and dashes toward the target. Hold to charge and release; at full charge, the attack range increases and damage is increased by 50%, and also inflicts [Paralysis] for 6s. In the [Elastic Burst] state, releasing without charging will also inflict [Paralysis].",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 58,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Spring Thrust",
+    "description": "Blinks near the target and attacks with a rapid series of thrusts. Using this while [Elastic Burst] is active increases the caster's damage by 30% for 20s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 68,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tail Flick Combo",
+    "description": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 35,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Bouncy",
+    "description": "Bounces continuously at high speed, dealing multi-hit damage to targets within range, and immediately gains [Elastic Burst].",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 168,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "hypnyto",
+  "name": "Hypnyto",
+  "morphology": "Basic Form",
+  "number": "10006",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Wind"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Lazy yet sharp, Hypnyto loves to lounge in soft, cozy nests. The pair of eye-like markings on its wings enhance the hypnotic effect when it releases its waves.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10574.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10574.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1057400.mp4",
+  "skills": [
+   {
+    "name": "Gust",
+    "description": "Flaps the wings to create a rectangular wind field that lasts 5s.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Refracted Feather Array",
+    "description": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Featherblade Chase",
+    "description": "Fires a feather to deal damage, dropping [Refracting Feathers] to the left and right of the locked-on target. If there is a [Refracted Feather Array] on the field, move [Refracted Feather Array] to under the target’s feet.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 63,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gale Bind",
+    "description": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gleamwing Chase",
+    "description": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dazzling Prismglare",
+    "description": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 9 Might to targets on the edge of the span.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 75,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Bewinged Kaleido-Eye",
+    "description": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 165,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "hypnyto-prismana",
+  "name": "Hypnyto",
+  "morphology": "Prismana Form",
+  "number": "10006",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Wind"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Prismatic Energy tints Hypnyto’s feathers a captivating pink. When it goes all-out with its hypnosis, the heart-shaped plumage on its wings aids the effect, leaving its opponent completely defenseless and unable to resist.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1057403.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1057403.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1057403.mp4",
+  "skills": [
+   {
+    "name": "Gust",
+    "description": "Flaps the wings to create a rectangular wind field that lasts 5s.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Refracted Feather Array",
+    "description": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Featherblade Chase",
+    "description": "Fires a feather to deal damage, dropping [Refracting Feathers] to the left and right of the locked-on target. If there is a [Refracted Feather Array] on the field, move [Refracted Feather Array] to under the target’s feet.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 63,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gale Bind",
+    "description": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Gleamwing Chase",
+    "description": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 30,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dazzling Prismglare",
+    "description": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 9 Might to targets on the edge of the span.",
+    "section": "Combat Skills",
+    "element": "Wind",
+    "power": 75,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Bewinged Kaleido-Eye",
+    "description": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 165,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of wind to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "jaguaraun",
+  "name": "Jaguaraun",
+  "morphology": "Basic Form",
+  "number": "10007",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Lightning"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Jaguaraun’s neck fur is incredibly thick, brimming with abundant Lightning Element. Like a brewing thundercloud, a dark tide churns beneath it. When it sprints, it tears past with the howl of a thunderstorm.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10713.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10713.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1071300.mp4",
+  "skills": [
+   {
+    "name": "Thundercloud Surge",
+    "description": "Gains Thunderstorm stacks in combat. Each stack increases Basic Attack Speed by 4%, up to 20 stacks. At max Thunderstorm stacks, enters the [Overcharge] state. While Overcharged, every 0.5s, Basic Attacks consume 2.5 Energy to trigger an extra thundercloud explosion, dealing Basic Attack Damage equal to 300% Might. The [Overcharge] state lasts 10s.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blink Strike",
+    "description": "Blinks forward in a dash, dealing damage to targets along the path. When cast in the [Overcharge] state, inflicts [Lockdown] on hit targets for 15s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunder Rush Claw",
+    "description": "Channels lightning energy into the caster’s foreclaws to deal damage to enemies in a large area ahead; can be cast twice in a row. Hitting a target grants 8 stacks of [Thunderstorm]. While in the [Overcharge] state, this skill is treated as Basic Attack Damage.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 70,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thundercloud Surge",
+    "description": "Jaguaraun unleashes its Thundercloud Energy, dealing damage once to nearby targets and strengthening itself. For 10s, Basic Attacks that hit a target grant 1 stack of [Thunderstorm].",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 35,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunder Rush Call",
+    "description": "Absorbs thundercloud energy, then slams the ground to send surging lightning outward, gaining 10 stacks of [Thunderstorm]. Also gains the [Super Armor] state for 5s.",
+    "section": "Innate Skills",
+    "element": "Lightning",
+    "power": 140,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "sparkelf",
+  "name": "Sparkelf",
+  "morphology": "Basic Form",
+  "number": "11001",
+  "region": "Season 1 Keepsakes",
+  "isBasic": true,
+  "stage": "3",
+  "elements": [
+   "Fire"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Sparkelves from the SylphIsle can draw energy from interactions with humans and Aniimo. The livelier and more joyful the gathering, the more energized they become.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_69993.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_69993.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/6999300.mp4",
+  "skills": [
+   {
+    "name": "Reliable Fire Companion",
+    "description": "When in a party, increases party 15% Fire Elemental Boost. When Energy is above 40, the effect increases to 20%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Inspiration",
+    "description": "Ignites flames to inspire the whole party, increasing party Fire Damage by 15% for 12s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Treat Feed",
+    "description": "Pulls out food to heal the party for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 0,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Leaping Sparks",
+    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and causing affected targets to take 100% increased damage while shielded for 20s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Spark Energy",
+    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and inflicting 2 stacks of [Fire Debuff].",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 50,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Keep the Fire Bolt Going!",
+    "description": "Passion Heats Up, dealing AoE Damage and increasing nearby allied units' Fire Elemental Boost by 25%% for 30 seconds",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 90,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "sparkelf-prismana",
+  "name": "Sparkelf",
+  "morphology": "Prismana Form",
+  "number": "11001",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Prismana Energy makes Sparkelf’s flames shimmer and flow, showing off a dazzling flair with confidence, while its bouncing movements become even more lively and playful.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_6999301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_6999301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/6999301.mp4",
+  "skills": [
+   {
+    "name": "Reliable Fire Companion",
+    "description": "When in a party, increases party 15% Fire Elemental Boost. When Energy is above 40, the effect increases to 20%.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Inspiration",
+    "description": "Ignites flames to inspire the whole party, increasing party Fire Damage by 15% for 12s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Treat Feed",
+    "description": "Pulls out food to heal the party for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 0,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Leaping Sparks",
+    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and causing affected targets to take 100% increased damage while shielded for 20s.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Spark Energy",
+    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and inflicting 2 stacks of [Fire Debuff].",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 50,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Keep the Fire Bolt Going!",
+    "description": "Passion Heats Up, dealing AoE Damage and increasing nearby allied units' Fire Elemental Boost by 25%% for 30 seconds",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 90,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
@@ -18130,6 +21404,326 @@
     "description": "Wields the power of wind to attack targets from a distance.",
     "section": "Innate Skills",
     "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "dewlop-coastal",
+  "name": "Dewlop",
+  "morphology": "Coastal Form",
+  "number": "087",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Some Dewlop wander through deserted city ruins. Over time, they grow sadder, and their purple glow deepens.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065103.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1065103.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1065103.mp4",
+  "skills": [
+   {
+    "name": "Water Spray",
+    "description": "Sprays water continuously.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dewtide Surge",
+    "description": "When a Water Aniimo on the Party deals Damage to a target with 10 or more stacks of  Elemental Debuff, each stack of Water Elemental Debuff grants 1.2% Water Elemental Boost. Also permanently grants self 20 stacks of  [Water Elemental Debuff] .",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Current Jet",
+    "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 25,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Iceburst Droplet",
+    "description": "Fires a dewdrop that creates an ice burst field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and Slows them by 15% for 6s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Whirlpool Dewdrop",
+    "description": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rapids Dewdrop",
+    "description": "Fires a dewdrop that creates a rapids field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and drains 10 Energy from them each second, lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Darktide Dewdrop",
+    "description": "Creates a dark magic field that pulls targets within the area toward its center once. The dewdrop deals damage to targets within the area every second for 6s. All targets standing inside the field have their damage reduced by 15%.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "dewlop-snowfield",
+  "name": "Dewlop",
+  "morphology": "Snowfield Form",
+  "number": "087",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Water",
+   "Ice"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "When it gets cold, the water inside Dewlop slowly freezes. Soon its whole body looks like a clear ice crystal.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065102.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1065102.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1065102.mp4",
+  "skills": [
+   {
+    "name": "Water Spray",
+    "description": "Sprays water continuously.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dewtide Surge",
+    "description": "When a Water Aniimo on the Party deals Damage to a target with 10 or more stacks of  Elemental Debuff, each stack of Water Elemental Debuff grants 1.2% Water Elemental Boost. Also permanently grants self 20 stacks of  [Water Elemental Debuff] .",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Current Jet",
+    "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 25,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Iceburst Droplet",
+    "description": "Fires a dewdrop that creates an ice burst field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and Slows them by 15% for 6s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Whirlpool Dewdrop",
+    "description": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rapids Dewdrop",
+    "description": "Fires a dewdrop that creates a rapids field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and drains 10 Energy from them each second, lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Darktide Dewdrop",
+    "description": "Creates a dark magic field that pulls targets within the area toward its center once. The dewdrop deals damage to targets within the area every second for 6s. All targets standing inside the field have their damage reduced by 15%.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "dewlop-waterfall",
+  "name": "Dewlop",
+  "morphology": "Waterfall Form",
+  "number": "087",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Water"
+  ],
+  "roles": [
+   "sup"
+  ],
+  "description": "Under the influence of the surging Water element within the waterfall, the Water flowing through Dewlop turns turbulent too—its tiny body roiling with the power of a raging current.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065101.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1065101.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1065101.mp4",
+  "skills": [
+   {
+    "name": "Water Spray",
+    "description": "Sprays water continuously.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dewtide Surge",
+    "description": "When a Water Aniimo on the Party deals Damage to a target with 10 or more stacks of  Elemental Debuff, each stack of Water Elemental Debuff grants 1.2% Water Elemental Boost. Also permanently grants self 20 stacks of  [Water Elemental Debuff] .",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Current Jet",
+    "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 25,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Iceburst Droplet",
+    "description": "Fires a dewdrop that creates an ice burst field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and Slows them by 15% for 6s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Whirlpool Dewdrop",
+    "description": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rapids Dewdrop",
+    "description": "Fires a dewdrop that creates a rapids field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and drains 10 Energy from them each second, lasting 6s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Darktide Dewdrop",
+    "description": "Creates a dark magic field that pulls targets within the area toward its center once. The dewdrop deals damage to targets within the area every second for 6s. All targets standing inside the field have their damage reduced by 15%.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Water",
     "power": 6,
     "cost": 0,
     "offensive": false,
@@ -23831,6 +27425,325 @@
   ]
  },
  {
+  "id": "wavwal-prismana",
+  "name": "Wavwal",
+  "morphology": "Prismana Form",
+  "number": "115",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Ice"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "Prismana energy transforms Wavwal, sharpening its tusks and giving it a crown of ice. Its bulky body looks like an iceberg catching the colors of the northern lights.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046302.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046302.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1046302.mp4",
+  "skills": [
+   {
+    "name": "Head Hammer",
+    "description": "Uses Head Hammer to unleash a shock wave.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Current",
+    "description": "Increases Energy Regen Rate by 24% for shielded Ice-type allies.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Slam Shut",
+    "description": "Leaps into the air and crashes down on the target, dealing AoE damage. While Wave Surge is active, the attack also traps the target in a ring of ice for 8s. Cast the skill again to dispel the prison.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 40,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sand Surge",
+    "description": "Charges toward the target, knocks back targets along the way and deals damage, while dispelling all negative effects. The charge grants Wave Surge, empowering other skills when chained together.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 10,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Silence Falls",
+    "description": "Leaps towards the target and crashes down, dealing AoE damage. While Wave Surge is active, the attack also Silences any targets hit for 4s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Snap",
+    "description": "Sweeps out a ring of ice and shatters it to deal damage. While Wave Surge is active, the skill also grants a shield equal to 10% of Max HP for 15s and restores 16 additional Energy.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tusks First",
+    "description": "Charges toward the target, knocking back enemies along the way and dealing damage. The charge grants Wave Surge, empowering other skills when chained together.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Weather the Storm",
+    "description": "Grants all allies a shield equal to 15% of the caster's Max HP for 20s, and immediately restores 16 Energy.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of ice to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "wavwal-tempest",
+  "name": "Wavwal",
+  "morphology": "Tempest Form",
+  "number": "115",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Earth",
+   "Ice"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "A Wavwal’s thick, rough coat keeps out the worst of the cold. Massive as a boulder, Wavwal stands firm even in a howling storm.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1046301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1046301.mp4",
+  "skills": [
+   {
+    "name": "Head Hammer",
+    "description": "Uses Head Hammer to unleash a shock wave.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Current",
+    "description": "Increases Energy Regen Rate by 24% for shielded Ice-type allies.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Slam Shut",
+    "description": "Leaps into the air and crashes down on the target, dealing AoE damage. While Wave Surge is active, the attack also traps the target in a ring of ice for 8s. Cast the skill again to dispel the prison.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 40,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sand Surge",
+    "description": "Charges toward the target, knocks back targets along the way and deals damage, while dispelling all negative effects. The charge grants Wave Surge, empowering other skills when chained together.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 10,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Silence Falls",
+    "description": "Leaps towards the target and crashes down, dealing AoE damage. While Wave Surge is active, the attack also Silences any targets hit for 4s.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Snap",
+    "description": "Sweeps out a ring of ice and shatters it to deal damage. While Wave Surge is active, the skill also grants a shield equal to 10% of Max HP for 15s and restores 16 additional Energy.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tusks First",
+    "description": "Charges toward the target, knocking back enemies along the way and dealing damage. The charge grants Wave Surge, empowering other skills when chained together.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Weather the Storm",
+    "description": "Grants all allies a shield equal to 15% of the caster's Max HP for 20s, and immediately restores 16 Energy.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 0,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of ice to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "tempecho-coraldune",
+  "name": "Tempecho",
+  "morphology": "Coraldune Form",
+  "number": "116",
+  "region": "Whisperwake Isles",
+  "isBasic": false,
+  "stage": "1",
+  "elements": [
+   "Water"
+  ],
+  "roles": [
+   "energy"
+  ],
+  "description": "Ancient Tempecho have returned to Sunset Shoals. The spirals on their shells look like ocean currents. Their antennae sway with the tide, and each tip has developed a pattern like a tiny whirlpool.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1064101.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1064101.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1064101.mp4",
+  "skills": [
+   {
+    "name": "Rewind",
+    "description": "Rewinds the scene in the area around you back to the past.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Tidal Echo",
+    "description": "When a Water-type ally in the party lands a critical hit, Tempelody gains 1 Wavenotes, up to 6. Each time Tempelody hits with a skill, it spends 2 Wavenotes to recover 9.6 Energy, up to 3 times per cast.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Undertow",
+    "description": "Summons a swirling water wave, dealing damage while pulling targets toward the center.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 27,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Breaking Wave",
+    "description": "Strikes the ground and unleashes a wave that deals damage and knocks back nearby enemies, leaving a pool of water in its wake.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 27,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Call and Response",
+    "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
   "id": "tempelody",
   "name": "Tempelody",
   "morphology": "Basic Form",
@@ -25529,638 +29442,40 @@
   ]
  },
  {
-  "id": "dazmand",
-  "name": "Dazmand",
-  "morphology": "Basic Form",
-  "number": "10002",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Lightning"
-  ],
-  "roles": [
-   "sup"
-  ],
-  "description": "They have flexible limbs and love to show off their flashy kicks to anyone watching. They wear their shed skin over their heads like a cool hood.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10474.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10474.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1047400.mp4",
-  "skills": [
-   {
-    "name": "Spotlight Moment",
-    "description": "The first skill this Aniimo uses within 5s of entering battle does not consume EP. Cooldown: 15s.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Break",
-    "description": "Attacks the targets while break dancing.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 54,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Thunder Sweep",
-    "description": "Performs a rapid spinning kick, dealing area damage and pulling in nearby targets in front of the user. Increases the entire team’s CRIT Rate for Lightning damage by 20% for 20s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 80,
-    "cost": 30,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Electricity Shock",
-    "description": "Curls into a ball and dashes at the target, dealing damage and applying 5 stacks of Lightning Debuff. If the target has more than 5 stacks of Lightning Debuff after being hit, applies [Paralysis] for 5s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 40,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "Wields the power of lightning to attack targets at close range.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Storm",
-    "description": "Spins upside down on its head at high speed, creating a massive lightning storm. During the skill, deals 12 hits of damage to targets in range, and each hit applies 1 stack of [Lightning Debuff]. The user can move while casting.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 150,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "fulmintis",
-  "name": "Fulmintis",
-  "morphology": "Basic Form",
-  "number": "10003",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Lightning"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "Evolved from a Wisptis with broken forelimbs absorbing the power of lightning. The reshaped reverse blades are incredibly sharp and flash with dazzling electric light.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10033.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10033.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1003300.mp4",
-  "skills": [
-   {
-    "name": "Cloak",
-    "description": "Enter Cloak state.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Electro Stash",
-    "description": "Restores 4 EP when a skill lands a critical hit.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Blade Storm",
-    "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 35,
-    "cost": 10,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Blade Impact",
-    "description": "Hold to enter Aim Mode and fire two Electric Blade Shock Waves. Critical hits inflict [Paralysis] on the target for 6s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 45,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Enhanced Lightning Blade",
-    "description": "Enhances the blade, increasing skill Crit Rate by 35% for 20s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 0,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Enhanced Light Blade",
-    "description": "Grants the blade Light Elemental Boost, increasing skill Crit Rate by 35% for 20s.",
-    "section": "Combat Skills",
-    "element": "Light",
-    "power": 0,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Thunder Lance",
-    "description": "Deals multiple hits to targets in a straight line. Targets hit will be [paralyzed] for 3s.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 180,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "fulmintis-prismana",
-  "name": "Fulmintis",
+  "id": "scrubbit-prismana",
+  "name": "Scrubbit",
   "morphology": "Prismana Form",
-  "number": "10003",
-  "region": "Season 1 Keepsakes",
+  "number": "099",
+  "region": "Season 2 Keepsakes",
   "isBasic": false,
   "stage": "3",
   "elements": [
    "Light",
-   "Lightning"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "Prismana energy gives Fulmintis a fresh burst of power, turning it into a red blur on the battlefield. This time, it’s not looking back!",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1003305.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1003305.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1003305.mp4",
-  "skills": [
-   {
-    "name": "Cloak",
-    "description": "Enter Cloak state.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Electro Stash",
-    "description": "Restores 4 EP when a skill lands a critical hit.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Blade Storm",
-    "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 35,
-    "cost": 10,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Lightning Blade Impact",
-    "description": "Hold to enter Aim Mode and fire two Electric Blade Shock Waves. Critical hits inflict [Paralysis] on the target for 6s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 45,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Enhanced Lightning Blade",
-    "description": "Enhances the blade, increasing skill Crit Rate by 35% for 20s.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 0,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Enhanced Light Blade",
-    "description": "Grants the blade Light Elemental Boost, increasing skill Crit Rate by 35% for 20s.",
-    "section": "Combat Skills",
-    "element": "Light",
-    "power": 0,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Thunder Lance",
-    "description": "Deals multiple hits to targets in a straight line. Targets hit will be [paralyzed] for 3s.",
-    "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 180,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "hoptail",
-  "name": "Hoptail",
-  "morphology": "Basic Form",
-  "number": "10004",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Wind",
-   "Lightning"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "They use their special fur to capture charged particles in the air to produce and store electricity.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10223.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10223.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1022300.mp4",
-  "skills": [
-   {
-    "name": "High Jump",
-    "description": "Allows you to perform a higher jump.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Elastic Potential",
-    "description": "After entering combat, each time Hoptail hits a target with a tail attack or bounces, it gains 1 stack of [Bounce]. At 4 stacks of [Bounce], it gains the [Bounce Burst] state, empowering its skills.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Hop Dash",
-    "description": "Gathers lightning power and dashes toward the target. Hold to charge and release; at full charge, the attack range increases and damage is increased by 50%, and also inflicts [Paralysis] for 6s. In the [Elastic Burst] state, releasing without charging will also inflict [Paralysis].",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 58,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Spring Thrust",
-    "description": "Blinks near the target and attacks with a rapid series of thrusts. Using this while [Elastic Burst] is active increases the caster's damage by 30% for 20s.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 68,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Tail Flick Combo",
-    "description": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 35,
-    "cost": 10,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Bouncy",
-    "description": "Bounces continuously at high speed, dealing multi-hit damage to targets within range, and immediately gains [Elastic Burst].",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 168,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "Wields the power of wind to attack targets at close range.",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "hypnyto",
-  "name": "Hypnyto",
-  "morphology": "Basic Form",
-  "number": "10006",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Wind"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "Lazy yet sharp, Hypnyto loves to lounge in soft, cozy nests. The pair of eye-like markings on its wings enhance the hypnotic effect when it releases its waves.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10574.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10574.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1057400.mp4",
-  "skills": [
-   {
-    "name": "Gust",
-    "description": "Flaps the wings to create a rectangular wind field that lasts 5s.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Refracted Feather Array",
-    "description": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Featherblade Chase",
-    "description": "Fires a feather to deal damage, dropping [Refracting Feathers] to the left and right of the locked-on target. If there is a [Refracted Feather Array] on the field, move [Refracted Feather Array] to under the target’s feet.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 63,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Gale Bind",
-    "description": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 30,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Gleamwing Chase",
-    "description": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target.",
-    "section": "Combat Skills",
-    "element": "Light",
-    "power": 30,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Dazzling Prismglare",
-    "description": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 9 Might to targets on the edge of the span.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 75,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Bewinged Kaleido-Eye",
-    "description": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s.",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 165,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "Wields the power of wind to attack targets from a distance.",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "hypnyto-prismana",
-  "name": "Hypnyto",
-  "morphology": "Prismana Form",
-  "number": "10006",
-  "region": "Season 1 Keepsakes",
-  "isBasic": false,
-  "stage": "3",
-  "elements": [
-   "Light",
-   "Wind"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "Prismatic Energy tints Hypnyto’s feathers a captivating pink. When it goes all-out with its hypnosis, the heart-shaped plumage on its wings aids the effect, leaving its opponent completely defenseless and unable to resist.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1057403.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1057403.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1057403.mp4",
-  "skills": [
-   {
-    "name": "Gust",
-    "description": "Flaps the wings to create a rectangular wind field that lasts 5s.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Refracted Feather Array",
-    "description": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Featherblade Chase",
-    "description": "Fires a feather to deal damage, dropping [Refracting Feathers] to the left and right of the locked-on target. If there is a [Refracted Feather Array] on the field, move [Refracted Feather Array] to under the target’s feet.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 63,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Gale Bind",
-    "description": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 30,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Gleamwing Chase",
-    "description": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target.",
-    "section": "Combat Skills",
-    "element": "Light",
-    "power": 30,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Dazzling Prismglare",
-    "description": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 9 Might to targets on the edge of the span.",
-    "section": "Combat Skills",
-    "element": "Wind",
-    "power": 75,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Bewinged Kaleido-Eye",
-    "description": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s.",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 165,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "Wields the power of wind to attack targets from a distance.",
-    "section": "Innate Skills",
-    "element": "Wind",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "jaguaraun",
-  "name": "Jaguaraun",
-  "morphology": "Basic Form",
-  "number": "10007",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Lightning"
+   "Water"
   ],
   "roles": [
    "break"
   ],
-  "description": "Jaguaraun’s neck fur is incredibly thick, brimming with abundant Lightning Element. Like a brewing thundercloud, a dark tide churns beneath it. When it sprints, it tears past with the howl of a thunderstorm.",
+  "description": "Scrubbit was born in a pond lit by Prismana Flow. With a crown of autumn leaves, a red maple cape, and gold patterns down its sides, it looks every bit the little prince.",
   "stats": null,
   "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10713.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10713.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1071300.mp4",
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1054304.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1054304.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1054304.mp4",
   "skills": [
    {
-    "name": "Thundercloud Surge",
-    "description": "Gains Thunderstorm stacks in combat. Each stack increases Basic Attack Speed by 4%, up to 20 stacks. At max Thunderstorm stacks, enters the [Overcharge] state. While Overcharged, every 0.5s, Basic Attacks consume 2.5 Energy to trigger an extra thundercloud explosion, dealing Basic Attack Damage equal to 300% Might. The [Overcharge] state lasts 10s.",
+    "name": "Water Aniipod",
+    "description": "Launch a Water Ball forward.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Sludge Clearing",
+    "description": "The final hit of a basic attack marks the target on the side farther from the caster with [Bruise]. When a skill hits the [Bruise] side, it removes [Bruise], deals damage equal to 35 Might, and applies 6 stacks of [Water Debuff].",
     "section": "Aniimo Traits",
     "element": null,
     "power": null,
@@ -26169,8 +29484,155 @@
     "source": "wiki"
    },
    {
-    "name": "Blink Strike",
-    "description": "Blinks forward in a dash, dealing damage to targets along the path. When cast in the [Overcharge] state, inflicts [Lockdown] on hit targets for 15s.",
+    "name": "Frogs Love Baths",
+    "description": "Swings forward to deal 3 hits of damage. If the target has at least 10 stacks of [Water Debuff], consumes 3 stacks to increase this skill’s Might by 35%.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 120,
+    "cost": 40,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Back-Pounding Leaf Strike",
+    "description": "Dashes forward and launches upward.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lumin Leaf Strike",
+    "description": "Dashes forward with an upward slash. Targets hit by the upward slash are [Stunned] for 3s.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Limber-Up Rapid Kicks",
+    "description": "Unleashes consecutive flying kicks forward, and restores 3% of own max HP.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 30,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rain-Pond Leaf Strike",
+    "description": "Dashes forward and launches upward, reducing the target’s healing received by 70% for 20s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Bath Shockwave",
+    "description": "Sends rippling waves forward to deal damage, and gains a Shield equal to 15% of own max HP for 20s.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 152,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "malevsera-prismana",
+  "name": "Malevsera",
+  "morphology": "Prismana Form",
+  "number": "113",
+  "region": "Season 2 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Light",
+   "Ice"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Prismana energy gives Malevsera an angelic glow. Each beat of its wings sheds a soft, soothing light. Only beneath that glow, it seems as sly as ever.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1042302.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1042302.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1042302.mp4",
+  "skills": [
+   {
+    "name": "Vicious Streak",
+    "description": "Malevsera gains up to 50% Break Efficiency based on how much HP it’s missing. The bonus peaks at 50% HP.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Unmasked",
+    "description": "Enters Umbral. Press the skill again to end this state, dealing damage to nearby enemies and gaining a shield equal to 7% of Max HP for 15s. While Umbral is active, gains 20% Ice Boost. When current HP is above 50% of Max HP, each skill cast consumes 10% of current HP. If the caster has a shield, the shield is consumed first.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 55,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Claws Out",
+    "description": "Unleashes a flurry of consecutive claw strikes.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 30,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Halo Hustle",
+    "description": "Dashes forward and attacks, reducing the healing received by targets hit by 50% for 15s.",
+    "section": "Combat Skills",
+    "element": "Light",
+    "power": 15,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Fiendish Hustle",
+    "description": "Lunges at the target and strikes.",
+    "section": "Combat Skills",
+    "element": "Ice",
+    "power": 25,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Volt Hustle",
+    "description": "Lunges forward to attack and reduce the target's Movement Speed by 25% for 5s.",
     "section": "Combat Skills",
     "element": "Lightning",
     "power": 15,
@@ -26179,41 +29641,21 @@
     "source": "wiki"
    },
    {
-    "name": "Thunder Rush Claw",
-    "description": "Channels lightning energy into the caster’s foreclaws to deal damage to enemies in a large area ahead; can be cast twice in a row. Hitting a target grants 8 stacks of [Thunderstorm]. While in the [Overcharge] state, this skill is treated as Basic Attack Damage.",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 70,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Thundercloud Surge",
-    "description": "Jaguaraun unleashes its Thundercloud Energy, dealing damage once to nearby targets and strengthening itself. For 10s, Basic Attacks that hit a target grant 1 stack of [Thunderstorm].",
-    "section": "Combat Skills",
-    "element": "Lightning",
-    "power": 35,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
     "name": "ATK",
-    "description": "(BREAK) Wields the power of lightning to attack targets at close range.",
+    "description": "Wields the power of ice to attack targets at close range.",
     "section": "Innate Skills",
-    "element": "Lightning",
+    "element": "Ice",
     "power": 6,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
    },
    {
-    "name": "Thunder Rush Call",
-    "description": "Absorbs thundercloud energy, then slams the ground to send surging lightning outward, gaining 10 stacks of [Thunderstorm]. Also gains the [Super Armor] state for 5s.",
+    "name": "Fiend's Verdict",
+    "description": "Casts aside the angelic guise and unleashes a flurry of claw strikes. The final blow instantly finishes off any target below 10% HP. Alpha and Omega enemies are immune to this execution.",
     "section": "Innate Skills",
-    "element": "Lightning",
-    "power": 140,
+    "element": "Ice",
+    "power": 155,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
@@ -26224,125 +29666,40 @@
   ]
  },
  {
-  "id": "sparkelf",
-  "name": "Sparkelf",
-  "morphology": "Basic Form",
-  "number": "11001",
-  "region": "Season 1 Keepsakes",
-  "isBasic": true,
-  "stage": "3",
-  "elements": [
-   "Fire"
-  ],
-  "roles": [
-   "sup"
-  ],
-  "description": "Sparkelves from the SylphIsle can draw energy from interactions with humans and Aniimo. The livelier and more joyful the gathering, the more energized they become.",
-  "stats": null,
-  "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_69993.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_69993.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/6999300.mp4",
-  "skills": [
-   {
-    "name": "Reliable Fire Companion",
-    "description": "When in a party, increases party 15% Fire Elemental Boost. When Energy is above 40, the effect increases to 20%.",
-    "section": "Aniimo Traits",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Inspiration",
-    "description": "Ignites flames to inspire the whole party, increasing party Fire Damage by 15% for 12s.",
-    "section": "Combat Skills",
-    "element": "Fire",
-    "power": 0,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Treat Feed",
-    "description": "Pulls out food to heal the party for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
-    "section": "Combat Skills",
-    "element": "Fire",
-    "power": 0,
-    "cost": 30,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Leaping Sparks",
-    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and causing affected targets to take 100% increased damage while shielded for 20s.",
-    "section": "Combat Skills",
-    "element": "Fire",
-    "power": 55,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Spark Energy",
-    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and inflicting 2 stacks of [Fire Debuff].",
-    "section": "Combat Skills",
-    "element": "Fire",
-    "power": 50,
-    "cost": 20,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "ATK",
-    "description": "Wields the power of fire to attack targets from a distance.",
-    "section": "Innate Skills",
-    "element": "Fire",
-    "power": 6,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Keep the Fire Bolt Going!",
-    "description": "Passion Heats Up, dealing AoE Damage and increasing nearby allied units' Fire Elemental Boost by 25%% for 30 seconds",
-    "section": "Innate Skills",
-    "element": "Fire",
-    "power": 90,
-    "cost": 0,
-    "offensive": false,
-    "source": "wiki"
-   }
-  ],
-  "sources": [
-   "wiki"
-  ]
- },
- {
-  "id": "sparkelf-prismana",
-  "name": "Sparkelf",
+  "id": "jartillary-prismana",
+  "name": "Jartillary",
   "morphology": "Prismana Form",
-  "number": "11001",
-  "region": "Season 1 Keepsakes",
+  "number": "120",
+  "region": "Season 2 Keepsakes",
   "isBasic": false,
   "stage": "3",
   "elements": [
-   "Fire"
+   "Dark",
+   "Earth"
   ],
   "roles": [
-   "sup"
+   "dps"
   ],
-  "description": "Prismana Energy makes Sparkelf’s flames shimmer and flow, showing off a dazzling flair with confidence, while its bouncing movements become even more lively and playful.",
+  "description": "Prismana energy gives Jartillary’s old, chipped jars a fresh shine. Even the once-black body inside now glows purple.",
   "stats": null,
   "habitats": [],
-  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_6999301.png",
-  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_6999301.png",
-  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/6999301.mp4",
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1066401.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1066401.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1066401.mp4",
   "skills": [
    {
-    "name": "Reliable Fire Companion",
-    "description": "When in a party, increases party 15% Fire Elemental Boost. When Energy is above 40, the effect increases to 20%.",
+    "name": "Treasure Hunt",
+    "description": "Search for nearby treasure.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Flexible Assembly",
+    "description": "The Jartillary can assemble makeshift pot cannon barrels to gain different modes of attack. In combat, each form change grants 25% Damage AMP for 10s.",
     "section": "Aniimo Traits",
     "element": null,
     "power": null,
@@ -26351,61 +29708,275 @@
     "source": "wiki"
    },
    {
-    "name": "Inspiration",
-    "description": "Ignites flames to inspire the whole party, increasing party Fire Damage by 15% for 12s.",
+    "name": "Mudfist Flurry",
+    "description": "[Suppression Mode]: Spins and lashes everything along the path, then assembles the pot cannon barrels, switches to [Bombardment Mode], and empowers itself to deal 15% extra damage to targets in the Break state for 15s.[Bombardment Mode]: Leaps toward the target and slams the ground, detonating the pot cannon barrels to deal AoE damage, then enters [Suppression Mode] and gains a shield equal to 5% of its Max HP for 15s.",
     "section": "Combat Skills",
-    "element": "Fire",
-    "power": 0,
+    "element": "Earth",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Shards of Fury",
+    "description": "[Suppression Mode]: Summons pottery shards that whirl around the caster, continuously slashing nearby targets for 5s. Each hit reduces the target's Earth Resistance by 15% for 15s.[Bombardment Mode]: Fires a powerful shot that deals AoE damage equal to 25% Might.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Pottery Onslaught",
+    "description": "[Suppression Mode]: Stomps the ground to deal AoE damage, then assembles the pot cannon barrels and switches to [Bombardment Mode], empowering itself to deal 15% more damage for 15s.[Bombardment Mode]: Overloads the pot cannon barrels, causing it to explode and deal AoE damage. Then switches to [Suppression Mode] and gains 20% Movement Speed for 15s.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 20,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Dark Pot Assault",
+    "description": "[Suppression Mode]: Stomps the ground to deal AoE damage, then assembles the pot cannon barrels and switches to [Bombardment Mode], empowering itself to gain [Super Armor] for 2s.[Bombardment Mode]: Overloads the pot cannon barrels and enters [Suppression Mode], dealing AoE damage and inflicting [Stunned] on the targets for 2s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 18,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Overcharged Pot Cannon",
+    "description": "Assembles a giant clay pot cannon and enters Bombardment Mode, and then keeps firing, dealing massive damage.",
+    "section": "Innate Skills",
+    "element": "Earth",
+    "power": 185,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
    },
    {
-    "name": "Treat Feed",
-    "description": "Pulls out food to heal the party for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
+    "name": "ATK",
+    "description": "Wields the power of earth to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Earth",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "stromp-prismana",
+  "name": "Stromp",
+  "morphology": "Prismana Form",
+  "number": "123",
+  "region": "Season 2 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire",
+   "Lightning"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Prismana energy makes its shell tougher, giving it a sleek metallic sheen. Brilliant crystals sharpen its armor blades, which crackle with dazzling electricity as it spins.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1067401.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1067401.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1067401.mp4",
+  "skills": [
+   {
+    "name": "Blazing Spin",
+    "description": "If the caster has no Spin, using a Skill or Ultimate grants 1 stack(s) of Spin for 8s. This effect can stack up to 3 times. While the Spin effect is active, the caster spins in place, dealing Fire Damage equal to 11 Might to nearby targets every second.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Lava Fountain",
+    "description": "Gains Fire Shield equal to 12% of Max HP for 15s.",
     "section": "Combat Skills",
     "element": "Fire",
     "power": 0,
-    "cost": 30,
-    "offensive": false,
-    "source": "wiki"
-   },
-   {
-    "name": "Leaping Sparks",
-    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and causing affected targets to take 100% increased damage while shielded for 20s.",
-    "section": "Combat Skills",
-    "element": "Fire",
-    "power": 55,
     "cost": 20,
     "offensive": false,
     "source": "wiki"
    },
    {
-    "name": "Spark Energy",
-    "description": "Hurls an empowered fireball that explodes on impact, dealing area damage and inflicting 2 stacks of [Fire Debuff].",
+    "name": "Scorching Wave Surge",
+    "description": "Release waves of heat in all directions, dealing Fire Damage to nearby targets. If the caster has Spin, consumes all Spin stacks. For each 1 stack consumed, deals an additional 15% Break Damage.",
     "section": "Combat Skills",
     "element": "Fire",
-    "power": 50,
+    "power": 60,
     "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Ram",
+    "description": "Charges forward, dealing Fire Damage to targets hit. If the caster has Spin, gains an additional 1 stack(s) of Spin, but its duration is not refreshed.",
+    "section": "Combat Skills",
+    "element": "Fire",
+    "power": 38,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Thunderous Charge",
+    "description": "Charges forward ferociously, dealing Lightning Damage to targets hit, and the next damage dealt by Spin becomes Lightning. While holding Spin, inflicts Paralyzed on the target for 6s.",
+    "section": "Combat Skills",
+    "element": "Lightning",
+    "power": 38,
+    "cost": 15,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Molten Eruption",
+    "description": "Spews lava from the shell, dealing Fire Damage to nearby enemies and creating four pools of magma around the caster for 8s. Enemies in the pools take continuous Fire Damage equal to 14 Might.",
+    "section": "Innate Skills",
+    "element": "Fire",
+    "power": 80,
+    "cost": 0,
     "offensive": false,
     "source": "wiki"
    },
    {
     "name": "ATK",
-    "description": "Wields the power of fire to attack targets from a distance.",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
     "section": "Innate Skills",
     "element": "Fire",
     "power": 6,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "stashix-prismana",
+  "name": "Stashix",
+  "morphology": "Prismana Form",
+  "number": "125",
+  "region": "Season 2 Keepsakes",
+  "isBasic": false,
+  "stage": "3",
+  "elements": [
+   "Fire",
+   "Earth"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Prismana energy led Stashix to a spot on the seafloor where gold and gems lay hidden. Now it wears the treasure for all to see.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1068303.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1068303.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1068303.mp4",
+  "skills": [
+   {
+    "name": "Gold Rush",
+    "description": "When Stashix hits a target with a skill different from the last one it used, the target drops a coin. Stashix picks up coins on contact, gaining 8% Break Efficiency per coin, up to 5 stacks. The bonus lasts 30s. There can be at most 9 Gold Coins on the field simultaneously.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
-    "name": "Keep the Fire Bolt Going!",
-    "description": "Passion Heats Up, dealing AoE Damage and increasing nearby allied units' Fire Elemental Boost by 25%% for 30 seconds",
-    "section": "Innate Skills",
+    "name": "You've Been Warned",
+    "description": "Leaps into the air and slams into the ground, dealing damage to nearby targets and reducing their damage dealt by 40% for 6s.",
+    "section": "Combat Skills",
+    "element": "Dark",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Coin Swipe",
+    "description": "Charges forward and swings both blades in a flurry of slashes, dealing 3 instances of damage to the targets hit and causing them to drop 3 Gold Coins.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 25,
+    "cost": 10,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Make Way!",
+    "description": "Leaps into the air and slams down onto the ground, dealing damage to nearby targets and inflicting Stunned on them for 2.5s.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Full Speed Ahead!",
+    "description": "Leaps into the air and slams into the ground, dealing damage to nearby targets and increasing the caster's Movement Speed by 15% and damage dealt by 15% for 20s.",
+    "section": "Combat Skills",
     "element": "Fire",
-    "power": 90,
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Rock the Reef",
+    "description": "Leaps into the air and slams into the ground, dealing damage to nearby targets and reducing their Movement Speed by 30% for 10s.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 20,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "No Quarter",
+    "description": "When the target is within 5m, sweeps the area in front in a fan-shaped arc, dealing damage to enemies hit and dealing damage again after 0.5s. When the target is more than 5m away, consumes all Gold Rush to fire gold coins at the target, with the number of gold coins increasing based on the stacks consumed.",
+    "section": "Combat Skills",
+    "element": "Earth",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of earth to attack targets at close range.",
+    "section": "Innate Skills",
+    "element": "Earth",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "All Hands on Deck",
+    "description": "Summon 3 Tressix Goons to attack the target. For the next 15s, the minions periodically release Coin Swipe, dealing damage to targets hit and causing them to drop Gold Coins. Each minion automatically picks up the nearest Gold Coin and turns it in, granting the Stashix a Break Efficiency bonus through Gold Rush.",
+    "section": "Innate Skills",
+    "element": "Earth",
+    "power": 12,
     "cost": 0,
     "offensive": false,
     "source": "wiki"
@@ -26694,6 +30265,82 @@
     "description": "Wields the power of ice to attack targets at close range.",
     "section": "Innate Skills",
     "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "tempestra-prismana",
+  "name": "Tempestra",
+  "morphology": "Prismana Form",
+  "number": "10010",
+  "region": "Season 2 Keepsakes",
+  "isBasic": false,
+  "stage": "4",
+  "elements": [
+   "Water"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "Tempestra guides the currents with its music. It weaves time and tide into ribbons that carry its notes. When it plays, even time seems to stop and listen.",
+  "stats": null,
+  "habitats": [],
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10644.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10644.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1064400.mp4",
+  "skills": [
+   {
+    "name": "Tidal Rhythm",
+    "description": "Tempestra’s Crit Rate is fixed at 20%. Its critical hits have 40% bonus Crit Damage.",
+    "section": "Aniimo Traits",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "A Solo to Remember",
+    "description": "Pulls nearby targets together and enters On the Record for 6s. During this time, records the damage dealt to each target by the caster's skills and Ultimate. When the effect ends, deals True DMG to each target equal to 35% of the accumulated damage.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 60,
+    "cost": 20,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cue the Waves",
+    "description": "Deals Water damage, immediately gains 2Note, and empowers the next 2 basic attack(s). Each hit from an empowered basic attack grants 1 Note. After accumulating 4 Note, this skill is enhanced into Slow the Tempo, dealing damage to all targets in range that is guaranteed to crit.",
+    "section": "Combat Skills",
+    "element": "Water",
+    "power": 70,
+    "cost": 30,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Hold the Note",
+    "description": "Stops time for all targets within range for 2s. If a target is in the Break state, its Break state timer is also paused (once per Break state). When the effect ends, deals Water damage to targets within range, with a guaranteed critical hit. If the user is under the effect of [On the Record], extends the current [On the Record] by 2s.",
+    "section": "Innate Skills",
+    "element": "Water",
+    "power": 180,
+    "cost": 0,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate Skills",
+    "element": "Water",
     "power": 6,
     "cost": 0,
     "offensive": false,
