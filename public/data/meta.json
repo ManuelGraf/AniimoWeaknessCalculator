@@ -1,20 +1,18 @@
 {
-  "generatedAt": "2026-12-12T04:34:22.079Z",
+  "generatedAt": "2026-12-12T05:16:55.505Z",
   "sources": [
     "wiki.aniimo.com",
-    "aniimoguide.com"
+    "aniidex.com"
   ],
   "counts": {
-    "forms": 315,
-    "base": 127,
-    "skills": 2224,
-    "offensiveSkills": 0,
+    "forms": 330,
+    "base": 136,
+    "skills": 2343,
+    "offensiveSkills": 1830,
     "bySource": {
-      "wiki": 315
+      "wiki+aniidex": 315,
+      "aniidex": 15
     }
   },
-  "warnings": 316,
-  "staleSources": [
-    "aniimoguide.com"
-  ]
+  "warnings": 0
 }

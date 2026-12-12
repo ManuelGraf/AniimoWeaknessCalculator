@@ -107,11 +107,15 @@ async function main() {
   const analytics = analyticsTagFrom(shell);
   if (analytics) console.log('  carrying over the Google Analytics tag from index.html');
 
-  const [chartData, roster, meta] = await Promise.all([
+  const [chartData, rawRoster, meta] = await Promise.all([
     readFile(path.join(DATA, 'elements.json'), 'utf8').then(JSON.parse),
     readFile(path.join(DATA, 'aniimo.json'), 'utf8').then(JSON.parse),
     readFile(path.join(DATA, 'meta.json'), 'utf8').then(JSON.parse),
   ]);
+  // Art copied from aniidex is stored relative to the site root; pages sit at
+  // different depths, so give it the site's absolute URL once, here.
+  const siteImage = (src) => (src && !/^https?:\/\//.test(src) ? abs(src) : src);
+  const roster = rawRoster.map((a) => ({ ...a, image: siteImage(a.image), head: siteImage(a.head) }));
 
   const chart = createChart(chartData);
   const ogImage = (await exists(path.join(DIST, 'og.png'))) ? 'og.png' : null;
@@ -524,8 +528,8 @@ ${forms}
 
 - Source: ${REPO}
 - Discussion: ${DISCUSSION}
-- Element chart verified against https://aniimoguide.com/elements on every data refresh.
-- Aniimo data from the official https://wiki.aniimo.com/, last synced ${new Date(meta.generatedAt).toISOString().slice(0, 10)}.
+- Element chart matches the table at https://aniidex.com/aniimo/elements/.
+- Aniimo data from the official https://wiki.aniimo.com/, with base stats and not-yet-published forms from https://aniidex.com/, last synced ${new Date(meta.generatedAt).toISOString().slice(0, 10)}.
 `;
 }
 

@@ -13,8 +13,17 @@ export interface Database {
  * prerenderer sets `__SITE_ROOT__` to the right number of `../`; the dev server
  * and the plain index page have none and stay where they are.
  */
-const url = (file: string) =>
-  new URL(`${window.__SITE_ROOT__ ?? './'}data/${file}`, document.baseURI).href;
+const fromRoot = (rel: string) =>
+  new URL(`${window.__SITE_ROOT__ ?? './'}${rel}`, document.baseURI).href;
+
+const url = (file: string) => fromRoot(`data/${file}`);
+
+/**
+ * Art copied from aniidex ships with the site and is stored relative to its
+ * root (`images/aniidex/heads/1051202.webp`); official art is absolute.
+ */
+export const imageUrl = (src: string | null): string | null =>
+  src && !/^https?:\/\//.test(src) ? fromRoot(src) : src;
 
 export async function loadDatabase(): Promise<Database> {
   const [chart, roster, meta] = await Promise.all([
@@ -22,7 +31,11 @@ export async function loadDatabase(): Promise<Database> {
     fetchJson<Aniimo[]>('aniimo.json'),
     fetchJson<Meta>('meta.json'),
   ]);
-  return { chart, roster, meta };
+  return {
+    chart,
+    roster: roster.map((a) => ({ ...a, image: imageUrl(a.image), head: imageUrl(a.head) })),
+    meta,
+  };
 }
 
 async function fetchJson<T>(file: string): Promise<T> {

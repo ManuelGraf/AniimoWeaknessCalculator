@@ -3,11 +3,11 @@
 // loop: it reads structured payloads, merges them, validates, and only then
 // overwrites the committed database.
 //
-// Only the official wiki is a hard dependency. If aniimoguide is down or its
-// payload stops parsing, the guide's share of the committed roster is reused
-// (stale, with a warning) rather than failing the run or dropping its forms.
+// Only the official wiki is a hard dependency. If aniidex is down or its data
+// stops parsing, aniidex's share of the committed roster is reused (stale,
+// with a warning) rather than failing the run or dropping its forms.
 //
-//   npm run sync                 official wiki + aniimoguide (default)
+//   npm run sync                 official wiki + aniidex (default)
 //   npm run sync -- --wiki-only  official wiki only
 //   npm run sync -- --no-cache   ignore the on-disk HTTP cache
 //   npm run sync -- --dry-run    report, but do not write anything
@@ -17,9 +17,9 @@ import { fileURLToPath } from 'node:url';
 
 import { makeClient } from './lib/http.mjs';
 import { scrapeWiki } from './lib/wiki.mjs';
-import { fetchRoster, attachSkillElements } from './lib/guide.mjs';
-import { mergeRosters, validate, formKey, guideFormsFromRoster } from './lib/merge.mjs';
-import { resolveHeads } from './lib/images.mjs';
+import { fetchRoster, ANIIDEX_ORIGIN } from './lib/aniidex.mjs';
+import { mergeRosters, validate, aniidexFormsFromRoster } from './lib/merge.mjs';
+import { resolveHeads, localiseImages } from './lib/images.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC = path.join(ROOT, 'public');
@@ -40,10 +40,10 @@ async function main() {
   const previous = await readFile(path.join(DATA, 'aniimo.json'), 'utf8').then(JSON.parse, () => []);
   const staleSources = [];
 
-  console.log(`\nAniimo data sync  (${wikiOnly ? 'official wiki only' : 'official wiki + aniimoguide'})\n`);
+  console.log(`\nAniimo data sync  (${wikiOnly ? 'official wiki only' : 'official wiki + aniidex'})\n`);
 
   console.log('wiki.aniimo.com');
-  const { forms: wikiForms, missing: wikiMissing, regions } = await scrapeWiki(client);
+  const { forms: wikiForms, missing: wikiMissing, regions, regionName } = await scrapeWiki(client);
   if (wikiMissing.length) console.log(`  no payload for ${plural(wikiMissing.length, 'entry', 'entries')}: ${wikiMissing.join(', ')}`);
   console.log(`  -> ${plural(wikiForms.length, 'form')}, ` +
               `${plural(wikiForms.reduce((n, f) => n + f.skills.length, 0), 'skill')}`);
@@ -53,43 +53,46 @@ async function main() {
   const heads = await resolveHeads(wikiForms, { cacheDir: useCache ? CACHE : null });
   console.log(`  -> ${heads.found}/${heads.total} head icons on the official CDN\n`);
 
-  let guideForms = [];
-  let guideProblem = null;
+  let dexForms = [];
+  let dexProblem = null;
   if (!wikiOnly) {
-    console.log('aniimoguide.com');
+    console.log('aniidex.com');
     try {
-      guideForms = await fetchRoster(client);
-      console.log(`  aniidex: ${plural(guideForms.length, 'form')}`);
+      dexForms = await fetchRoster(client, { regionName });
+      console.log(`  ${plural(dexForms.length, 'form')}`);
       // A layout change tends to parse to a short list rather than throw.
-      const before = previous.filter((a) => a.sources.includes('guide')).length;
-      if (guideForms.length < before * 0.9) {
-        guideProblem = `aniidex shrank from ${before} to ${guideForms.length} forms`;
+      const before = previous.filter((a) => a.sources.includes('aniidex')).length;
+      if (dexForms.length < before * 0.9) {
+        dexProblem = `shrank from ${before} to ${dexForms.length} forms`;
       }
     } catch (err) {
-      guideProblem = err.message;
+      dexProblem = err.message;
     }
 
-    if (guideProblem) {
-      guideForms = guideFormsFromRoster(previous);
-      staleSources.push('aniimoguide.com');
-      console.log(`  UNAVAILABLE (${guideProblem})`);
-      console.log(`  -> reusing ${plural(guideForms.length, 'form')} from the committed roster
-`);
-    } else {
-      // The wiki already types every skill it knows, so only fetch detail pages
-      // for the forms the wiki is missing.
-      const covered = new Set(wikiForms.map((w) => formKey(w.name, w.morphology)));
-      const gaps = guideForms.filter((g) => !covered.has(formKey(g.name, g.morphology)));
-      console.log(`  ${plural(gaps.length, 'form')} not on the wiki -> reading their skill elements`);
-      await attachSkillElements(client, gaps);
-      console.log('');
+    if (dexProblem) {
+      dexForms = aniidexFormsFromRoster(previous);
+      staleSources.push('aniidex.com');
+      console.log(`  UNAVAILABLE (${dexProblem})`);
+      console.log(`  -> reusing ${plural(dexForms.length, 'form')} from the committed roster`);
     }
+    console.log('');
   }
 
-  const roster = mergeRosters(wikiForms, guideForms, regions);
+  const roster = mergeRosters(wikiForms, dexForms, regions);
+
+  // aniidex art is served from this site, not hotlinked (see images.mjs).
+  const art = await localiseImages(roster, { publicDir: PUBLIC, origin: ANIIDEX_ORIGIN, dryRun });
+  if (art.total) {
+    console.log(`aniidex images: ${art.total} in use, ` +
+                (dryRun ? `${art.toDownload} to download, ` : `${art.downloaded} downloaded, `) +
+                `${art.pruned} unused ${dryRun ? 'to remove' : 'removed'}` +
+                (art.failed.length ? `, ${art.failed.length} FAILED` : ''));
+  }
+
   const { errors, warnings } = validate(roster, chart, previous);
+  for (const f of art.failed) warnings.unshift(`aniidex: could not download ${f}`);
   for (const m of wikiMissing) warnings.unshift(`wiki: no payload for ${m}`);
-  if (guideProblem) warnings.unshift(`aniimoguide unavailable, reused committed data (${guideProblem})`);
+  if (dexProblem) warnings.unshift(`aniidex unavailable, reused committed data (${dexProblem})`);
 
   const bySource = roster.reduce((acc, a) => {
     const k = a.sources.join('+');
@@ -98,9 +101,10 @@ async function main() {
   }, {});
 
   const offensive = roster.reduce((n, a) => n + a.skills.filter((s) => s.offensive).length, 0);
+  const shared = roster.reduce((n, a) => n + a.skills.filter((s) => s.sharedFrom).length, 0);
   console.log(`\nroster: ${plural(roster.length, 'form')}  (${Object.entries(bySource).map(([k, v]) => `${k}: ${v}`).join(', ')})`);
   const totalSkills = roster.reduce((n, a) => n + a.skills.length, 0);
-  console.log(`skills: ${totalSkills} total, ${offensive} element-tagged offensive`);
+  console.log(`skills: ${totalSkills} total, ${offensive} element-tagged offensive, ${shared} shared from sibling forms`);
 
   if (warnings.length) {
     console.log(`\n${plural(warnings.length, 'warning')}:`);
@@ -127,11 +131,11 @@ async function main() {
 
   const meta = {
     generatedAt: new Date().toISOString(),
-    sources: wikiOnly ? ['wiki.aniimo.com'] : ['wiki.aniimo.com', 'aniimoguide.com'],
+    sources: wikiOnly ? ['wiki.aniimo.com'] : ['wiki.aniimo.com', 'aniidex.com'],
     counts: {
       forms: roster.length,
       base: roster.filter((a) => a.isBasic).length,
-      skills: roster.reduce((n, a) => n + a.skills.length, 0),
+      skills: totalSkills,
       offensiveSkills: offensive,
       bySource,
     },

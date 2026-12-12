@@ -39,11 +39,13 @@ describe('published chart', () => {
 });
 
 describe('dual-element defenders', () => {
-  test("aniimoguide's worked examples", () => {
-    // "Wind meets Hexxin's Dark and Grass sides at once, 1.6 x 1.6 = 2.56x"
+  test('matches what aniidex.com shows for dual-element Aniimo', () => {
+    // Hexxin (Dark/Grass): "takes more damage from Wind (x2.56) ... less from Earth (x0.39)"
     expect(round(chart.against('Wind', ['Dark', 'Grass']))).toBe(2.56);
-    // "Fire into Glacy's Water and Ice sides comes out at 0.625 x 1.6 = 1x"
-    expect(round(chart.against('Fire', ['Water', 'Ice']))).toBe(1);
+    expect(round(chart.against('Earth', ['Dark', 'Grass']))).toBe(0.3906);
+    // Inferlupa (Dark/Fire): Water x1.6 (Fire side only), Earth x1 (1.6 x 0.625)
+    expect(round(chart.against('Water', ['Dark', 'Fire']))).toBe(1.6);
+    expect(round(chart.against('Earth', ['Dark', 'Fire']))).toBe(1);
   });
 
   test('all five bands are reachable', () => {

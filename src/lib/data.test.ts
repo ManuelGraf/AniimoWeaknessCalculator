@@ -58,7 +58,7 @@ describe('database integrity', () => {
 
   test('skills only come from the two known sources', () => {
     const sources = new Set(roster.flatMap((a) => a.skills.map((s) => s.source)));
-    expect([...sources].sort()).toEqual(['guide', 'wiki']);
+    expect([...sources].sort()).toEqual(['aniidex', 'wiki']);
   });
 });
 
@@ -80,13 +80,14 @@ describe('artwork', () => {
     }
   });
 
-  test('official art is preferred, with the community site as fallback', () => {
+  test('official art is preferred, with copies of aniidex art as fallback', () => {
     const official = roster.filter((a) => a.image?.includes('worldx-website-cdn.aniimo.com'));
     expect(official.length).toBeGreaterThan(roster.length / 2);
-    // Anything not on the official CDN must still be a usable absolute URL.
+    // Fallback art ships with the site, so it is a local path, never a hotlink.
+    const USABLE = /^(https:\/\/worldx-website-cdn\.aniimo\.com\/|images\/aniidex\/(heads|renders)\/)/;
     for (const a of roster) {
-      expect(a.image, `${a.name}`).toMatch(/^https:\/\//);
-      expect(a.head, `${a.name}`).toMatch(/^https:\/\//);
+      expect(a.image, `${a.name}`).toMatch(USABLE);
+      expect(a.head, `${a.name}`).toMatch(USABLE);
     }
   });
 

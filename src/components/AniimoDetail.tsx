@@ -237,11 +237,11 @@ export function AniimoDetail({ chart, aniimo, siteRoot, onRoster, prev = null, n
                 {(
                   [
                     ['HP', aniimo.stats.hp],
-                    ['P.ATK', aniimo.stats.physicalAttack],
-                    ['M.ATK', aniimo.stats.magicAttack],
-                    ['P.DEF', aniimo.stats.physicalDefense],
-                    ['M.DEF', aniimo.stats.magicDefense],
-                    ['Haste', aniimo.stats.haste],
+                    ['ATK', aniimo.stats.atk],
+                    ['P.DEF', aniimo.stats.pdef],
+                    ['M.DEF', aniimo.stats.mdef],
+                    ['REGEN', aniimo.stats.regen],
+                    ['BREAK', aniimo.stats.break],
                   ] as const
                 ).map(([label, value]) => (
                   <div key={label}>
@@ -433,7 +433,13 @@ function MoveRow({ move: m, best }: { move: ScoredMove; best: boolean }) {
           {best && <span className="best-chip">Best</span>}
         </span>
         <span className="move__meta">
-          {[m.skill.section, `base ${m.power}`, m.skill.cost ? `cost ${m.skill.cost}` : null]
+          {[
+            m.skill.section,
+            `base ${m.power}`,
+            m.skill.cost ? `cost ${m.skill.cost}` : null,
+            // Combat skills carry over between forms; say where this one is learnt.
+            m.skill.sharedFrom ? `from ${m.skill.sharedFrom}` : null,
+          ]
             .filter(Boolean)
             .join(' · ')}
         </span>

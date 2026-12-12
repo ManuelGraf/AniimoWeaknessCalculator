@@ -19,8 +19,8 @@ export const WIKI_ELEMENT = {
 };
 
 // Numeric element ids used by `skill.source.attributes`. Derived from the skill
-// icon ids (1005300_Skill_10500080 -> 105 -> Fire) and verified in sync.mjs
-// against the element badges aniimoguide renders for the same skills.
+// icon ids (1005300_Skill_10500080 -> 105 -> Fire); aniidex.com's `elementType`
+// uses the same ids for the same skills.
 export const SKILL_ELEMENT_ID = {
   2: 'Ice', 3: 'Water', 4: 'Lightning', 5: 'Fire', 6: 'Grass',
   8: 'Earth', 9: 'Wind', 12: 'Dark', 13: 'Light',
@@ -36,6 +36,18 @@ const formPath = (entryId, morphology, region = '') =>
 
 function mapElements(keys) {
   return (keys ?? []).map((k) => WIKI_ELEMENT[k]).filter(Boolean);
+}
+
+// The wiki's section headings change wording now and then ("Combat" became
+// "Combat Skills", "Trait" became "Aniimo Traits"); the rest of the code keys on
+// four fixed names, and a move outside Combat/Innate never counts as offensive.
+export function sectionOf(title) {
+  const t = String(title ?? '').toLowerCase();
+  if (t.includes('combat')) return 'Combat';
+  if (t.includes('innate')) return 'Innate';
+  if (t.includes('trait')) return 'Trait';
+  if (t.includes('mobility')) return 'Mobility';
+  return title ?? null;
 }
 
 const isVideo = (url) => typeof url === 'string' && /\.(mp4|webm|mov)(\?|$)/i.test(url);
@@ -61,7 +73,7 @@ function collectSkills(node, section, out) {
     out.push({
       name: String(props.descTitle).trim(),
       description: String(props.descContent ?? '').trim(),
-      section: here ?? null,
+      section: sectionOf(here),
       icon: props.icon ?? null,
       power: src.power === '' || src.power == null ? null : Number(src.power),
       cost: src.consume === '' || src.consume == null ? null : Number(src.consume),
@@ -184,7 +196,7 @@ export async function scrapeWiki(client) {
     const { entryId: id, name, countryId } = entry.searchKey;
     const morphology = entry.searchKey.currentMorphology || 'Basic Form';
     const hit = await fetchFormIn(client, id, morphology, name, ['', countryId ? `/${countryId}` : '']);
-    // Not fatal: aniimoguide still covers it, and validate() catches a real drop.
+    // Not fatal: aniidex still covers it, and validate() catches a real drop.
     if (!hit) { missing.push(`${name} ${morphology} (entry ${id}, region ${countryId})`); return null; }
     return {
       ...hit.form, regionPath: hit.regionPath, countryId,
@@ -218,5 +230,11 @@ export async function scrapeWiki(client) {
     return hit && { ...hit.form, regionPath: hit.regionPath, region: base.region };
   });
 
-  return { forms: [...bases, ...variants].filter(Boolean), missing, regions: tags.map((t) => t.name) };
+  return {
+    forms: [...bases, ...variants].filter(Boolean),
+    missing,
+    regions: tags.map((t) => t.name),
+    // Region id -> name. The game's ids, so aniidex's `book.id` reads against it too.
+    regionName,
+  };
 }

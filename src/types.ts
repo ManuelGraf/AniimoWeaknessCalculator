@@ -37,17 +37,23 @@ export interface Skill {
   cost: number | null;
   /** True only for element-tagged Combat/Innate skills - the ones that can score a matchup. */
   offensive: boolean;
-  source: 'wiki' | 'guide';
+  source: 'wiki' | 'aniidex';
+  /**
+   * Set when the skill is learnt in another form of the same Aniimo (Combat
+   * skills carry over between forms): that form's morphology, e.g. "Valley Form".
+   */
+  sharedFrom?: string;
 }
 
+/** Base stats, under the game's own names. */
 export interface Stats {
   total: number;
   hp: number;
-  physicalAttack: number;
-  magicAttack: number;
-  physicalDefense: number;
-  magicDefense: number;
-  haste: number;
+  atk: number;
+  pdef: number;
+  mdef: number;
+  regen: number;
+  break: number;
 }
 
 export interface Aniimo {
@@ -64,15 +70,18 @@ export interface Aniimo {
   roles: string[];
   description: string;
   stats: Stats | null;
-  habitats: string[];
-  /** Stage render, official wiki CDN where available. Always a still image. */
+  /**
+   * Stage render, official wiki CDN where available. Always a still image.
+   * Either an absolute URL or, for art copied from aniidex, a path relative to
+   * the site root (`images/aniidex/...`); loadDatabase() resolves those.
+   */
   image: string | null;
-  /** Round head icon, used in the search list. */
+  /** Round head icon, used in the search list. Same URL rules as `image`. */
   head: string | null;
   /** Official VFX loop (.mp4). Not currently rendered. */
   animation: string | null;
   skills: Skill[];
-  sources: Array<'wiki' | 'guide'>;
+  sources: Array<'wiki' | 'aniidex'>;
 }
 
 export interface Meta {

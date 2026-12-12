@@ -1,22 +1,18 @@
 // Fold the two sources into one roster.
 //
-// wiki.aniimo.com is official and tags every combat skill with its element, so
-// it wins on anything it knows. aniimoguide.com is a community site that tracks
-// newer Aniimo sooner and carries base stats the wiki does not publish, so it
-// fills the gaps.
-import { GUIDE_ORIGIN } from './guide.mjs';
+// wiki.aniimo.com is official and wins on anything it knows: elements, moves,
+// art, region. aniidex.com is a community site that reads the game's own data,
+// tracks new forms sooner and carries what the wiki does not publish (base
+// stats, stage names), so it fills the gaps.
 
-// The wiki renamed some habitat forms; aniimoguide still uses the old names.
-// Matching on the wiki's name keeps aniimoguide's slug, so page URLs hold.
-const FORM_RENAMES = {
-  'mountain woods form': 'timberline form',
-  'sea of flowers form': 'flowerfield form',
-  'rainstorm form': 'rainfall form',
-};
+// If a source ever names a form differently from the wiki (it has happened:
+// Mountain Woods became Timberline), map the other name to the wiki's here, in
+// lower case, so the two records pair up instead of showing the form twice.
+const FORM_ALIASES = {};
 
 export const formKey = (name, morphology) => {
   const m = String(morphology || 'Basic Form').toLowerCase().trim();
-  return `${String(name).toLowerCase().trim()}::${FORM_RENAMES[m] ?? m}`;
+  return `${String(name).toLowerCase().trim()}::${FORM_ALIASES[m] ?? m}`;
 };
 
 const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -38,52 +34,83 @@ function cleanSkill(s, source) {
   };
 }
 
-const absolute = (url) =>
-  !url ? null : /^https?:\/\//.test(url) ? url : `${GUIDE_ORIGIN}${url.startsWith('/') ? '' : '/'}${url}`;
+// Learning a Combat skill in one form unlocks it for every form of that Aniimo
+// (not for the rest of its evolution line), so each form lists the Combat
+// skills of its siblings too, marked with the form they come from. Innate
+// skills - the basic attack and the ultimate - stay with their own form.
+function shareCombatSkills(roster) {
+  const byName = new Map();
+  for (const a of roster) {
+    if (!byName.has(a.name)) byName.set(a.name, []);
+    byName.get(a.name).push(a);
+  }
+  for (const forms of byName.values()) {
+    if (forms.length < 2) continue;
+    // Base form first, then by name, so the same move always credits the same form.
+    const ordered = [...forms].sort((x, y) => (y.isBasic - x.isBasic) || x.morphology.localeCompare(y.morphology));
+    const pool = new Map();
+    for (const f of ordered) {
+      for (const s of f.skills) {
+        if (s.section === 'Combat' && !pool.has(s.name)) pool.set(s.name, { ...s, sharedFrom: f.morphology });
+      }
+    }
+    for (const f of forms) {
+      const own = new Set(f.skills.map((s) => s.name));
+      const extra = [...pool.values()].filter((s) => !own.has(s.name) && s.sharedFrom !== f.morphology);
+      if (!extra.length) continue;
+      // Right after the form's own Combat skills, so the list stays grouped.
+      const at = f.skills.findLastIndex((s) => s.section === 'Combat') + 1 || f.skills.length;
+      f.skills = [...f.skills.slice(0, at), ...extra, ...f.skills.slice(at)];
+    }
+  }
+}
 
 // `regionOrder` is the wiki's own region order, used to break ties.
-export function mergeRosters(wikiForms, guideForms, regionOrder = []) {
+export function mergeRosters(wikiForms, aniidexForms, regionOrder = []) {
   const wikiByKey = new Map(wikiForms.map((w) => [formKey(w.name, w.morphology), w]));
-  const guideByKey = new Map(guideForms.map((g) => [formKey(g.name, g.morphology), g]));
-  const keys = [...new Set([...wikiByKey.keys(), ...guideByKey.keys()])];
+  const dexByKey = new Map(aniidexForms.map((x) => [formKey(x.name, x.morphology), x]));
+  const keys = [...new Set([...wikiByKey.keys(), ...dexByKey.keys()])];
 
   const roster = keys.map((key) => {
     const w = wikiByKey.get(key) ?? null;
-    const g = guideByKey.get(key) ?? null;
+    const x = dexByKey.get(key) ?? null;
 
-    // Prefer the wiki's skills: every one of its combat skills is element-tagged.
     const skills = w?.skills?.length
       ? w.skills.map((s) => cleanSkill(s, 'wiki'))
-      : (g?.skills ?? []).map((s) => cleanSkill(s, 'guide'));
+      : (x?.skills ?? []).map((s) => cleanSkill(s, 'aniidex'));
 
-    const name = w?.name ?? g.name;
-    const morphology = w?.morphology ?? g.morphology ?? 'Basic Form';
+    const name = w?.name ?? x.name;
+    const morphology = w?.morphology ?? x.morphology ?? 'Basic Form';
+    const image = w?.image ?? x?.image ?? null;
 
     return {
-      id: g?.slug ?? slugify(`${name}-${morphology === 'Basic Form' ? '' : morphology}`).replace(/-form$/, ''),
+      // Derived from the name, never from a source's own slug, so page URLs
+      // survive a change of sources.
+      id: slugify(`${name}-${morphology === 'Basic Form' ? '' : morphology}`).replace(/-form$/, ''),
       name,
       morphology,
-      number: w?.entryId ?? g?.number ?? null,
-      region: w?.region ?? g?.region ?? null,
+      number: w?.entryId ?? x?.number ?? null,
+      region: w?.region ?? x?.region ?? null,
       isBasic: morphology === 'Basic Form',
-      stage: g?.stage ?? w?.stage ?? null,
-      elements: (w?.elements?.length ? w.elements : g?.elements) ?? [],
-      roles: (w?.roles?.length ? w.roles : g?.roles) ?? [],
-      description: w?.description || g?.description || '',
-      stats: g?.stats ?? null,
-      habitats: g?.habitats ?? [],
-      // Official art first, community art as the backstop. Most Prismana and
-      // weather forms have no wiki head icon, so they fall through to the guide.
-      image: w?.image ?? absolute(g?.image) ?? null,
-      head: w?.head ?? absolute(g?.head) ?? w?.image ?? null,
+      // aniidex has the stage names (Lumin, Gamma, Nova); the wiki only numbers them.
+      stage: x?.stage ?? w?.stage ?? null,
+      elements: (w?.elements?.length ? w.elements : x?.elements) ?? [],
+      roles: (w?.roles?.length ? w.roles : x?.roles) ?? [],
+      description: w?.description || x?.description || '',
+      stats: x?.stats ?? null,
+      // Official art first, aniidex as the backstop: most Prismana and weather
+      // forms have no wiki head icon, and aniidex-only forms have no wiki art.
+      image,
+      head: w?.head ?? x?.head ?? image,
       animation: w?.animation ?? null,
       skills,
-      sources: [w && 'wiki', g && 'guide'].filter(Boolean),
+      sources: [w && 'wiki', x && 'aniidex'].filter(Boolean),
     };
   });
 
-  // A form neither source places (aniimoguide only labels later regions)
-  // belongs wherever its other forms do.
+  shareCombatSkills(roster);
+
+  // A form neither source places belongs wherever its other forms do.
   const regionOf = new Map();
   for (const a of roster) if (a.region && !regionOf.has(a.name)) regionOf.set(a.name, a.region);
   for (const a of roster) a.region ??= regionOf.get(a.name) ?? null;
@@ -118,14 +145,14 @@ export function mergeRosters(wikiForms, guideForms, regionOrder = []) {
   return roster;
 }
 
-// The inverse of mergeRosters for aniimoguide's share: turn the committed roster
-// back into guide-shaped forms, so a run where aniimoguide is down or has changed
-// its layout can reuse the last good guide data instead of dropping it.
-export function guideFormsFromRoster(roster) {
+// The inverse of mergeRosters for aniidex's share: turn the committed roster
+// back into aniidex-shaped forms, so a run where aniidex is down or has changed
+// its layout can reuse the last good aniidex data instead of dropping it.
+// Shared skills are left out; mergeRosters derives them again.
+export function aniidexFormsFromRoster(roster) {
   return roster
-    .filter((a) => a.sources.includes('guide'))
+    .filter((a) => a.sources.includes('aniidex'))
     .map((a) => ({
-      slug: a.id,
       number: a.number,
       region: a.region ?? null,
       name: a.name,
@@ -135,10 +162,11 @@ export function guideFormsFromRoster(roster) {
       roles: a.roles,
       description: a.description,
       stats: a.stats,
-      habitats: a.habitats,
       image: a.image,
       head: a.head,
-      skills: a.skills.map((s) => ({ ...s, elements: s.element ? [s.element] : [] })),
+      skills: a.skills
+        .filter((s) => !s.sharedFrom)
+        .map((s) => ({ ...s, elements: s.element ? [s.element] : [] })),
     }));
 }
 

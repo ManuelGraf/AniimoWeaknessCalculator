@@ -383,20 +383,28 @@ function Footer({ meta }: { meta: Database['meta'] }) {
       <div className="page">
         <div className="foot-note">
           <p>
-            Element chart from{' '}
-            <a href="https://aniimoguide.com/elements" target="_blank" rel="noopener">
-              aniimoguide.com
+            Element chart matches the table on{' '}
+            <a href="https://aniidex.com/aniimo/elements/" target="_blank" rel="noopener">
+              aniidex.com
             </a>
             . Aniimo data from{' '}
             <a href="https://wiki.aniimo.com/" target="_blank" rel="noopener">
               wiki.aniimo.com
             </a>{' '}
-            (official){meta.sources.length > 1 && ' and aniimoguide.com'}. Refresh with{' '}
-            <code>npm run sync</code>.
+            (official)
+            {meta.sources.length > 1 && (
+              <>
+                {' '}and{' '}
+                <a href="https://aniidex.com/" target="_blank" rel="noopener">
+                  aniidex.com
+                </a>
+              </>
+            )}
+            . Refresh with <code>npm run sync</code>.
           </p>
           <p>
             Dual-element defenders multiply both matchups, so 1.6 × 1.6 = 2.56×. The game does not
-            document this; it follows the rule and worked examples published on aniimoguide.
+            document this; aniidex.com applies the same rule on every Aniimo page.
           </p>
           <p>An unofficial fan project, not affiliated with or endorsed by the makers of Aniimo.</p>
         </div>

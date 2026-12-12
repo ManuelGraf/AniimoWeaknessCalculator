@@ -30,7 +30,6 @@ const mon = (
   roles,
   description: '',
   stats: null,
-  habitats: [],
   image: null,
   head: null,
   animation: null,

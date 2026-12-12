@@ -89,7 +89,7 @@ placed by hand. "See what hits X hardest" reads that element in the picker above
   - their **core element** — the element of their Innate skills (basic ATK and the Ultimate),
     `coreElements()`. The data has no "core skill" flag; Innate is the proxy. It is always one of
     the form's own types, and on a dual type usually only one (Thunderstorm Scorchhowl, Fire/Lightning,
-    counts as Fire only). The ~20 guide-only forms with no moves fall back to their typing;
+    counts as Fire only). A form with no Innate moves on record falls back to its typing;
   - plus any other element they have an **outstanding** move of: `OUTSTANDING_POWER` (65) might or
     more and not a dash, glide or dodge (`isMobilityMove()`), so Thornblade's 75-might Water move
     counts but Stellarys' 74-might Chill Glide does not. The threshold sits at 65 so that
@@ -134,11 +134,12 @@ the only pair that hit each other for 1.6×. Every element resists itself except
 
 ### Dual elements
 
-The game does not document how two-element Aniimo take damage.
-[aniimoguide](https://aniimoguide.com/elements) states that both sides are read at once and the
-multipliers multiply, with worked examples (Wind into Dark/Grass Hexxin is `1.6 × 1.6 = 2.56×`; Fire
-into Water/Ice Glacy is `0.625 × 1.6 = 1×`). This app follows that rule, which yields five possible
-results: 2.56, 1.6, 1, 0.625 and 0.390625. Both worked examples are pinned in the test suite.
+The game does not document how two-element Aniimo take damage. Both sides are read at once and the
+multipliers multiply: Wind into Dark/Grass Hexxin is `1.6 × 1.6 = 2.56×`, Earth into it
+`0.625 × 0.625 = 0.39×`. That is also what [aniidex.com](https://aniidex.com/aniimo/hexxin/) shows
+on every dual-element Aniimo's page (checked 2026-12-12 against Hexxin and Inferlupa, which are
+pinned in the test suite). This app follows that rule, which yields five possible results: 2.56,
+1.6, 1, 0.625 and 0.390625.
 
 If the game turns out to cap or average instead, `dualRule` in
 [`public/data/elements.json`](public/data/elements.json) records the assumption in one place.
@@ -146,7 +147,7 @@ If the game turns out to cap or average instead, `dualRule` in
 ## Refreshing the data
 
 ```bash
-npm run sync           # official wiki + aniimoguide  (default)
+npm run sync           # official wiki + aniidex  (default)
 npm run sync:wiki      # official wiki only
 npm run sync:check     # dry run, no cache, writes nothing
 ```
@@ -159,21 +160,22 @@ changes, that cache still holds the old responses, and the sync will quietly reb
 roster: it finishes in about a second instead of ~15. Use `sync:check` or `node scripts/sync.mjs
 --no-cache`, or delete `.cache/`. CI starts without a cache, so it is not affected.
 
-Only the official wiki is a hard dependency. If aniimoguide is down, or its payload stops parsing
-(an exception, or an Aniidex more than 10% shorter than the guide-backed forms already committed),
-the run reuses the guide's share of the committed `aniimo.json` instead: the same forms, stats,
-stages, habitats, icons and ids, rebuilt by `guideFormsFromRoster` in
-[`scripts/lib/merge.mjs`](scripts/lib/merge.mjs). That data is stale but not lost. The run warns
-(also as a GitHub annotation) and writes `"staleSources": ["aniimoguide.com"]` into `meta.json`.
-Don't use `sync:wiki` as an outage workaround: it drops the guide-only forms and every stat block.
+Only the official wiki is a hard dependency. If aniidex is down, or its data stops parsing (an
+exception, or a roster more than 10% shorter than the aniidex-backed forms already committed), the
+run reuses aniidex's share of the committed `aniimo.json` instead: the same forms, stats, stages and
+images, rebuilt by `aniidexFormsFromRoster` in [`scripts/lib/merge.mjs`](scripts/lib/merge.mjs).
+That data is stale but not lost. The run warns (also as a GitHub annotation) and writes
+`"staleSources": ["aniidex.com"]` into `meta.json`. Don't use `sync:wiki` as an outage workaround:
+it drops the aniidex-only forms, every stat block and the downloaded fallback art.
 
-Output lands in `public/data/` and is committed:
+Output lands in `public/` and is committed:
 
 | File | |
 | --- | --- |
-| `elements.json` | The element chart. Hand-maintained; checked for internal consistency on every sync and in the tests. |
-| `aniimo.json` | The roster: elements, roles, stats, skills. Generated. |
-| `meta.json` | Sync timestamp, counts and per-source breakdown. Generated. |
+| `data/elements.json` | The element chart. Hand-maintained; checked for internal consistency on every sync and in the tests. |
+| `data/aniimo.json` | The roster: elements, roles, stats, skills. Generated. |
+| `data/meta.json` | Sync timestamp, counts and per-source breakdown. Generated. |
+| `images/aniidex/` | Fallback art copied from aniidex (see [Artwork](#artwork)). Generated. |
 
 [`sync-data.yml`](.github/workflows/sync-data.yml) runs this every Monday, commits anything that
 changed, and then **calls the deploy workflow directly**. It has to call it: a push made with the
@@ -205,40 +207,58 @@ Its entry ids are only unique **within a region** (`searchKey.countryId` in the 
 - Adding the region id to a home-region page does not work either: it returns the HTML page, not JSON.
 
 So [`scripts/lib/wiki.mjs`](scripts/lib/wiki.mjs) tries the bare path first and falls back to the
-regional one. It only accepts a payload whose name matches the entry it asked for, and variant forms
-reuse whichever path worked for their base. An entry with no working page is a warning, not a fatal
-error, because aniimoguide still covers it. (The sync broke on 2026-10-30 when the wiki introduced
-this; before that every page used the bare path.)
+regional one, and only accepts a payload whose name matches the entry it asked for. An entry with no
+working page is a warning, not a fatal error, because aniidex still covers it. (The sync broke on
+2026-10-30 when the wiki introduced this; before that every page used the bare path.)
 
-The wiki has also **renamed habitat forms** that aniimoguide still calls by the old names:
-Mountain Woods → Timberline, Sea of Flowers → Flowerfield, Rainstorm → Rainfall. `FORM_RENAMES` in
-[`scripts/lib/merge.mjs`](scripts/lib/merge.mjs) pairs them. The wiki's name is shown, and
-aniimoguide's slug is kept as the id (`emberpup-mountain-woods`), so page URLs stay put. If a sync
-suddenly shows the same form twice, once wiki-only and once guide-only, another rename is the likely
-cause: add it there.
+Since Season 2 (fixed 2026-12-12) two more things hold:
 
-**[aniimoguide.com](https://aniimoguide.com/aniidex)** — community. Tracks new Aniimo sooner and
-carries base stats the wiki does not publish. Its whole Aniidex, including regional and Prismana
-forms, is in one page payload.
+- **Every form carries its own region.** Squashel's Basic Form is in Breezy Plains, but its Valley
+  and Prismana Forms only answer under `/item/048/valley-form/300301`. Each form's own `countryId`
+  from the base page's `morphologyList` decides its URL, not the base form's.
+- **An index entry is not always a Basic Form.** Season 2 Keepsakes are indexed by their Prismana
+  Form and have no Basic Form page at all, so the scraper fetches whichever form the index names.
 
-The wiki wins on anything it knows; aniimoguide fills the gaps. At the time of writing (2026-10-30)
-that is 247 forms from both, none from the wiki alone and 18 from aniimoguide alone. When the two
-were first cross-checked across every skill they share, **995 agreed and 0 contradicted**. The only
-differences were skills aniimoguide leaves untagged, which the wiki supplies.
+The wiki also **rewords its section headings** from time to time ("Combat" became "Combat Skills").
+`sectionOf()` in `wiki.mjs` maps them back to the four names the code uses (Combat, Innate, Trait,
+Mobility). Without it no move counts as offensive and the offence panel goes blank, which happened
+between 2026-11 and 2026-12-12.
 
-**Why aniimoguide stays.** It looks optional, but it is the only source for a lot of what ships:
-the forms the wiki has not published yet, **all** base stats, stage, habitats, 26 head icons, and
-most ids (its slugs, which the prerendered page URLs are built from). Removing it would empty the
-stat blocks and drop those forms. So it is a soft dependency instead (see
-[Refreshing the data](#refreshing-the-data)). It can go once the `guide` count in
-`meta.json → counts.bySource` reaches 0 *and* stats come from somewhere else. Then delete
-`scripts/lib/guide.mjs`, give `mergeRosters` its own ids (keep the current ones stable), and drop the
-credit link in `src/App.tsx`.
+**[aniidex.com](https://aniidex.com/)** — community. Tracks new forms sooner than the wiki and carries
+what the wiki does not publish: base stats and stage names. It is another Nuxt site, but its
+`_payload.json` only holds text. The game data itself is bundled into its JavaScript as
+`JSON.parse(`…`)` blocks: `pets` (every species with its forms, elements, stage, role, region and
+moves) and `cpSpecies` (stats per form). The bundle names are content hashes that change with every
+aniidex deploy, so [`scripts/lib/aniidex.mjs`](scripts/lib/aniidex.mjs) reads which bundles the
+`/aniimo/forms/` page and one detail page load, downloads them, and recognises the data by its key.
+Only the JSON is read; none of the bundled code is run.
+
+aniidex names its role codes differently: its `TANK`, `BUFF` and `DEBUFF` are the wiki's `break`,
+`sup` and `energy` (checked form by form). Its element ids are the wiki's skill element ids.
+
+The wiki wins on anything it knows; aniidex fills the gaps. On 2026-12-12 that was 315 forms from
+both and 15 from aniidex alone (e.g. Squashel's Coastal Form, Helgon's Mountain Form, and the Basic
+Forms of Flameruff and Glynsera, which the wiki does not list). The two agreed on the elements of
+every form they share.
+
+Ids are built from the name and form (`squashel-coastal`), never from a source's own slug, so page
+URLs survive a change of sources. If a source ever names a form differently from the wiki (the
+previous community source still said "Mountain Woods" for Timberline), the same form shows up
+twice, once per source: add the other name to `FORM_ALIASES` in
+[`scripts/lib/merge.mjs`](scripts/lib/merge.mjs). aniidex uses the wiki's names, so it is empty today.
+
+**Moves are shared between forms.** In the game, learning a Combat skill in one form unlocks it for
+every form of that Aniimo (not for its pre-evolution). The wiki mostly lists the full pool on each
+form's page already; `shareCombatSkills()` in `merge.mjs` fills in the rest, so every form of an
+Aniimo has the same Combat skills. A move added that way carries `sharedFrom` (the form it is learnt
+in), which the move lists show. Innate skills (basic attack and ultimate) stay with their own form,
+as the wiki lists them.
 
 **The element chart is not scraped.** It is public, small and stable, so it is hand-kept in
-`elements.json`. An earlier version re-checked it against aniimoguide's element page on every sync,
-by regex over that page's English prose. That broke whenever the wording changed and protected the
-data least likely to change, so it was removed. If the game rebalances elements, edit
+`elements.json`. An earlier version re-checked it against a community site's element page on every
+sync, by regex over that page's English prose. That broke whenever the wording changed and
+protected the data least likely to change, so it was removed. On 2026-12-12 all 81 cells matched
+[aniidex's table](https://aniidex.com/aniimo/elements/). If the game rebalances elements, edit
 `elements.json` by hand; `validate()` and `src/lib/chart.test.ts` catch an inconsistent edit.
 
 Skills that carry no element at all (movement, buffs, heals, and a few utility moves) are kept but
@@ -250,10 +270,10 @@ Each form has a `region` (e.g. `"Breezy Plains"`, or `null`), and `number` is th
 number, so the two are always read together. Sources, in priority order:
 
 1. The wiki: `countryId` mapped to a name through `aniimo-country-tags-en` in the index payload.
-2. aniimoguide's `region` field. It only labels regions after the first (today just Whisperwake
-   Isles).
-3. Another form of the same Aniimo that has a region. This covers Prismana and weather forms that
-   are only on aniimoguide.
+   A form takes the region of the index entry that lists it, so Squashel's Valley Form sorts with
+   Squashel even though its page lives under Whisperwake Isles.
+2. aniidex's `book.id`, the same region ids, named through the wiki's table.
+3. Another form of the same Aniimo that has a region.
 
 `mergeRosters` writes the roster already sorted: by region, then dex number, base form before
 variants. Regions are ordered by their lowest dex number, with the wiki's own order breaking ties.
@@ -262,29 +282,35 @@ after both. Forms with no region go last.
 
 The app and the static pages **do not re-sort by number**, since numbers repeat across regions. They
 group the roster as written with `byRegion()` in [`src/lib/data.ts`](src/lib/data.ts), mirrored in
-[`scripts/lib/matchups.mjs`](scripts/lib/matchups.mjs). Unplaced forms show as "Other". Today
-that is 10: Irisalis and Somniwing (almost certainly Breezy Plains, but only on aniimoguide, which
-does not link them to their evolution lines), Lunara/Helion and their Fennelun/Soleon transforms
-(no region on the wiki either), and the unreleased Cheekie, Wavwal, Malangel and Malevsera. They
-move into their region as soon as a source labels them. Detail pages show the region next to the
-number.
+[`scripts/lib/matchups.mjs`](scripts/lib/matchups.mjs). Unplaced forms show as "Other". On
+2026-12-12 that was 4: Lunara/Helion and their Fennelun/Soleon transforms, which neither source
+places. They move into their region as soon as a source labels them. Detail pages show the region
+next to the number.
 
 ### Artwork
 
-Official art from the wiki's CDN is preferred, with aniimoguide as the fallback. Two traps here,
-both handled in [`scripts/lib/images.mjs`](scripts/lib/images.mjs):
+Official art from the wiki's CDN is preferred, with aniidex as the fallback. Three things to know,
+all handled in [`scripts/lib/images.mjs`](scripts/lib/images.mjs):
 
 - The wiki's `illustrationImage` is an **`.mp4`** VFX loop, not a still. It is kept in its own
   `animation` field so it can never end up in an `<img>`. (Nothing renders it yet — it is there if
   you want an animated detail view.)
 - Round head icons for the search list are **not** in the payload. They sit next to the stage render
   under the same id (`Wiki_Aniimo_1005101.png` → `Wiki_PetHead_1005101.png`), so the URL is derived —
-  and therefore verified with a `HEAD` request before it is written, because 28 forms (mostly
-  Prismana and weather variants) have no head of their own. Those fall back to aniimoguide.
+  and therefore verified with a `HEAD` request before it is written, because 50 forms (mostly
+  Prismana and weather variants) have no head of their own. Those fall back to aniidex.
   Results are cached, so repeat syncs cost nothing.
+- aniidex art is **copied, not hotlinked**. `localiseImages()` downloads each fallback image once
+  into `public/images/aniidex/{heads,renders}/` and the data points at that local path
+  (`images/aniidex/heads/1051202.webp`). That costs aniidex no bandwidth per visit, and its render
+  URLs carry content hashes, so a redeploy there cannot break images here. Renders are fetched at
+  512 px through aniidex's own resizer (the originals are 2048 px, ~0.5 MB). Files no form uses
+  any more are deleted on the next sync. The app resolves the relative paths in `loadDatabase()`,
+  the prerender with `abs()`.
 
-Currently 247/265 stage images and 215/265 head icons come from the official CDN; the rest from
-aniimoguide. Every entry has both, and the test suite asserts they are still images.
+On 2026-12-12, 315/330 stage images and 265/330 head icons came from the official CDN; 78 images
+(2.1 MB) were copied from aniidex. Every entry has both, and the test suite asserts they are still
+images and never hotlinks.
 
 ## Tests
 
@@ -297,13 +323,14 @@ in `test/fixtures/`, so a weekly data refresh never breaks a test (refresh it on
 `npm run fixtures`):
 
 - `src/lib/chart.test.ts` — matchup maths, including a 729-case check that dual-element order never
-  changes the result, and aniimoguide's two published examples.
+  changes the result, and the dual-element numbers aniidex shows for Hexxin and Inferlupa.
 - `src/lib/data.test.ts` — database integrity. Every Aniimo has 1–2 known elements, every offensive
   skill has a valid element, and off-element moves survive the merge. This is what catches a bad scrape.
 - `src/lib/team.test.ts` — team scoring on synthetic forms worked out by hand: defence scores, the
   core-element / outstanding-move rule and both switches, benched supports and minor moves, the
   recommendations, and share-link round trips.
-- `scripts/lib/merge.test.ts` — the aniimoguide fallback rebuilds the committed roster exactly.
+- `scripts/lib/merge.test.ts` — the aniidex fallback rebuilds the committed roster exactly, and
+  Combat skills are shared across an Aniimo's forms (but not Innate ones, nor across evolutions).
 - `src/App.test.tsx` — renders the app against the real data: search, routing to a form's own page,
   deep links, the roster grid, the chart, and the handover from a prerendered page.
 - `src/components/AniimoDetail.test.tsx` — the move scoring behind that page: STAB, dual targets,
@@ -334,13 +361,13 @@ every lookup the tool supports:
                                 and every Fire Aniimo
 /element/fire-earth/       ×36  dual pairings (the 9 no Aniimo has are noindex)
 /aniimo/                   every form as a tile, and every form's weakness in one table
-/aniimo/glacy/             ×265 matchup table, move coverage, stats, habitats
+/aniimo/glacy/             ×330 matchup table, move coverage, stats
 /team/                     team builder; statically, the best counters per element and how teams are scored
 404.html, robots.txt, sitemap.xml, llms.txt
 ```
 
 `/aniimo/` is the landing page for *"what is every Aniimo weak to"*. It carries the same tile grid
-the app shows, written statically, then a plain table of all 265 forms with their elements, what
+the app shows, written statically, then a plain table of all forms with their elements, what
 deals each the most damage and what it resists, and a count of how many forms each attacking element
 is super effective against. The tiles say it in icons, so each one also states its spread in a
 sentence for a screen reader, and the table states it again in plain view — an icon grid is not
@@ -418,9 +445,10 @@ src/
 scripts/
   sync.mjs            orchestrates a refresh, validates, writes
   lib/wiki.mjs        official wiki  (Nuxt payloads)
-  lib/guide.mjs       aniimoguide    (Next.js flight chunks)
+  lib/aniidex.mjs     aniidex.com    (JSON blocks in its script bundles)
   lib/devalue.mjs     rehydrates Nuxt's flattened payload format
-  lib/merge.mjs       merge + validation rules, and the guide fallback
+  lib/merge.mjs       merge, shared Combat skills, validation, and the aniidex fallback
+  lib/images.mjs      verifies official head icons, copies aniidex fallback art
   prerender.mjs       writes the static pages, sitemap, robots and llms.txt
   lib/site.mjs        where the site lives (the only place a URL is written)
   lib/matchups.mjs    matchup maths in plain JS, mirrored from src/lib/chart.ts
@@ -484,9 +512,8 @@ same geometry for every element and diffs the markup the same way the tile test 
 ## Caveats
 
 - Dual-element handling is an inference, not documented game behaviour. See above.
-- 66 combat skills across 18 Aniimo carry no element on either source and are excluded from
-  coverage; `npm run sync` lists them as warnings. Almost all are aniimoguide-only forms
-  (Prismana and unreleased) that the wiki has not published.
+- A combat skill with no element on either source is excluded from coverage, and `npm run sync`
+  lists it as a warning. On 2026-12-12 there were none.
 - Dex numbers are per region, not global; see [Regions](#regions).
 - Artwork is hotlinked from the source CDNs rather than vendored, and falls back to a monogram if a
   request fails.

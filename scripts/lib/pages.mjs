@@ -512,7 +512,7 @@ export function aniimoPage({ chart, aniimo, roster, up }) {
 <thead><tr><th scope="col">Move</th><th scope="col">Element</th><th scope="col" class="num">Power</th><th scope="col">Strong against</th></tr></thead>
 <tbody>${moves
         .map(
-          (s) => `<tr><th scope="row">${esc(s.name)}</th>
+          (s) => `<tr><th scope="row">${esc(s.name)}${s.sharedFrom ? ` <span class="muted">(learnt in ${esc(s.sharedFrom)})</span>` : ''}</th>
 <td>${elChip(s.element, `${up}${paths.element(s.element)}`)}</td>
 <td class="num">${s.power ?? '—'}</td>
 <td class="muted">${esc(list(chart.strongAgainst(s.element)))}</td></tr>`,
@@ -555,11 +555,11 @@ export function aniimoPage({ chart, aniimo, roster, up }) {
   const statsBlock = aniimo.stats
     ? `<dl class="stats" data-app-owns>${[
         ['HP', aniimo.stats.hp],
-        ['P.ATK', aniimo.stats.physicalAttack],
-        ['M.ATK', aniimo.stats.magicAttack],
-        ['P.DEF', aniimo.stats.physicalDefense],
-        ['M.DEF', aniimo.stats.magicDefense],
-        ['Haste', aniimo.stats.haste],
+        ['ATK', aniimo.stats.atk],
+        ['P.DEF', aniimo.stats.pdef],
+        ['M.DEF', aniimo.stats.mdef],
+        ['REGEN', aniimo.stats.regen],
+        ['BREAK', aniimo.stats.break],
         ['Total', aniimo.stats.total],
       ]
         .map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)
@@ -608,15 +608,6 @@ ${
     ? `<section class="card card--flow">
 <h2>Other ${esc(aniimo.name)} forms</h2>
 ${rosterList(up, otherForms)}
-</section>`
-    : ''
-}
-
-${
-  aniimo.habitats.length
-    ? `<section class="card card--flow">
-<h2>Where to find ${esc(aniimo.name)}</h2>
-<div class="prose"><p>${esc(list(aniimo.habitats))}.</p></div>
 </section>`
     : ''
 }

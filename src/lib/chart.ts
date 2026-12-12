@@ -2,10 +2,11 @@
  * Pure element maths. No React and no DOM, so the tests exercise it directly.
  *
  * Aniimo uses three bands - 1.6x, 1x, 0.625x - read attacker -> defender. The
- * game has never documented dual-element defenders, but aniimoguide states the
- * two sides are read at once and the multipliers multiply, which is also how
- * the worked examples on their element page come out. That gives five possible
- * results against a dual: 2.56, 1.6, 1, 0.625 and 0.390625.
+ * game has never documented dual-element defenders; the two sides are read at
+ * once and the multipliers multiply, which is how aniidex.com scores every
+ * dual-element Aniimo (Hexxin, Dark/Grass, takes Wind at 2.56x and Earth at
+ * 0.39x). That gives five possible results against a dual: 2.56, 1.6, 1,
+ * 0.625 and 0.390625.
  */
 import type { ChartData, Element } from '../types';
 

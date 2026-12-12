@@ -202,7 +202,6 @@ describe('App', () => {
       roles: ['dps'],
       description: 'A synthetic Aniimo used to prove the app is data-driven.',
       stats: null,
-      habitats: [],
       image: 'https://example.invalid/a.png',
       head: 'https://example.invalid/h.png',
       animation: null,
@@ -546,7 +545,7 @@ describe('App', () => {
       const h1s = screen.getAllByRole('heading', { level: 1 });
       expect(h1s).toHaveLength(1);
       expect(h1s[0]!.textContent).toBe('Aniimo Weakness Calculator');
-      expect(screen.getByText(/Where the numbers come from|Element chart from/)).toBeTruthy();
+      expect(screen.getByText(/Where the numbers come from|Element chart matches/)).toBeTruthy();
     });
   });
 });

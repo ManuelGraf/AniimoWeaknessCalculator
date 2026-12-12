@@ -337,14 +337,14 @@ export const crumbs = (trail) =>
 export const footer = (up, meta) => `<footer class="site-footer">
 <div class="page">
 <div class="foot-note">
-<p><strong>Where the numbers come from.</strong> The element chart is taken from
-<a href="https://aniimoguide.com/elements" rel="nofollow noopener">aniimoguide.com</a> and re-verified against that page on
-every data refresh. Aniimo, their forms, stats and move lists come from the official
-<a href="https://wiki.aniimo.com/" rel="nofollow noopener">wiki.aniimo.com</a>, last synced
-<time datetime="${esc(meta.generatedAt)}">${esc(isoDate(meta.generatedAt))}</time>
+<p><strong>Where the numbers come from.</strong> The element chart matches the table published on
+<a href="https://aniidex.com/aniimo/elements/" rel="nofollow noopener">aniidex.com</a>. Aniimo, their forms and move
+lists come from the official <a href="https://wiki.aniimo.com/" rel="nofollow noopener">wiki.aniimo.com</a>, with base
+stats and the forms the wiki has not published yet from <a href="https://aniidex.com/" rel="nofollow noopener">aniidex.com</a>,
+last synced <time datetime="${esc(meta.generatedAt)}">${esc(isoDate(meta.generatedAt))}</time>
 (${meta.counts.forms} forms, ${meta.counts.skills} moves).</p>
-<p>Dual-element defenders multiply both matchups, so 1.6 \u00d7 1.6 = 2.56\u00d7. The game does not document this; the
-calculator follows the rule and worked examples published on aniimoguide.</p>
+<p>Dual-element defenders multiply both matchups, so 1.6 \u00d7 1.6 = 2.56\u00d7. The game does not document this;
+aniidex.com applies the same rule on every Aniimo page.</p>
 <p>An unofficial fan project, not affiliated with or endorsed by the makers of Aniimo.</p>
 </div>
 <nav aria-label="Site">
