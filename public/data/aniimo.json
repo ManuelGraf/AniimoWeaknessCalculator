@@ -306,51 +306,10 @@
    "regen": 80,
    "break": 45
   },
-  "image": "images/aniidex/renders/1005200.webp",
-  "head": "images/aniidex/heads/10052.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10052.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10052.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1005200.mp4",
   "skills": [
-   {
-    "name": "ATK",
-    "description": "Wields the power of fire to attack targets at close range.",
-    "section": "Innate",
-    "element": "Fire",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Fire Bolt",
-    "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 10s. Hold the skill button to aim.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 30,
-    "cost": 10,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Fire Kick",
-    "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 72,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Pebble Kick",
-    "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
-    "section": "Combat",
-    "element": "Earth",
-    "power": 40,
-    "cost": 0,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Highland Form"
-   },
    {
     "name": "Hustle",
     "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
@@ -359,7 +318,7 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Scorching Flames",
@@ -369,10 +328,51 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Kick",
+    "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 72,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Pebble Kick",
+    "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+    "section": "Combat",
+    "element": "Earth",
+    "power": 40,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Fire Bolt",
+    "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 30,
+    "cost": 10,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of fire to attack targets at close range.",
+    "section": "Innate",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -638,7 +638,7 @@
     "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
     "section": "Combat",
     "element": "Fire",
-    "power": 84,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -763,7 +763,7 @@
     "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
     "section": "Combat",
     "element": "Fire",
-    "power": 84,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -887,7 +887,7 @@
     "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
     "section": "Combat",
     "element": "Fire",
-    "power": 84,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -1012,7 +1012,7 @@
     "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
     "section": "Combat",
     "element": "Fire",
-    "power": 84,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -1136,7 +1136,7 @@
     "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
     "section": "Combat",
     "element": "Fire",
-    "power": 84,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -1271,7 +1271,7 @@
     "description": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times.",
     "section": "Combat",
     "element": "Dark",
-    "power": 60,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1299,121 +1299,6 @@
   ],
   "sources": [
    "wiki",
-   "aniidex"
-  ]
- },
- {
-  "id": "inferlupa-prismana",
-  "name": "Inferlupa",
-  "morphology": "Prismana Form",
-  "number": "004",
-  "region": "Breezy Plains",
-  "isBasic": false,
-  "stage": "Nova",
-  "elements": [
-   "Dark",
-   "Fire"
-  ],
-  "roles": [
-   "break"
-  ],
-  "description": "A Flameruff who challenged the strong and lost. Having absorbed the souls of companions who fell with equal bitterness, it is driven by the desire for revenge.",
-  "stats": {
-   "total": 541,
-   "hp": 95,
-   "atk": 89,
-   "pdef": 70,
-   "mdef": 80,
-   "regen": 99,
-   "break": 108
-  },
-  "image": "images/aniidex/renders/1005503.webp",
-  "head": "images/aniidex/heads/1005503.webp",
-  "animation": null,
-  "skills": [
-   {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of darkness to attack targets at close range.",
-    "section": "Innate",
-    "element": "Dark",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Unbroken Flameruff Spirit",
-    "description": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times.",
-    "section": "Combat",
-    "element": "Dark",
-    "power": 60,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Hunting Pack",
-    "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone while in the [Full Energy] state.",
-    "section": "Combat",
-    "element": "Dark",
-    "power": 60,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Crossfire",
-    "description": "Fires a flame ray that penetrates targets and deals up to 9 hits of damage. While [Full Energy] is active, Might increases by 45%.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 65,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Blazing Wolf Assault",
-    "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone that gains [Super Armor] for 10s while in the [Full Energy] state.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 60,
-    "cost": 15,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
-   },
-   {
-    "name": "Wolfpack Onslaught",
-    "description": "Summons a soul clone to perform a forward Tackle. Upon hitting a target, it explodes, dealing damage.",
-    "section": "Innate",
-    "element": "Dark",
-    "power": 194,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Hustle",
-    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   },
-   {
-    "name": "Full Energy",
-    "description": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill. Damage dealt by that skill is treated as basic attack damage.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   }
-  ],
-  "sources": [
    "aniidex"
   ]
  },
@@ -1470,7 +1355,7 @@
     "description": "Flies overhead, dropping stars that damage targets. Hitting the same target 3 times increases this Aniimo’s EP recovery rate by 10% for 10s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1544,7 +1429,7 @@
     "description": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1554,7 +1439,7 @@
     "description": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1574,7 +1459,7 @@
     "description": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1659,7 +1544,7 @@
     "description": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1669,7 +1554,7 @@
     "description": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1689,7 +1574,7 @@
     "description": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1774,7 +1659,7 @@
     "description": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1784,7 +1669,7 @@
     "description": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -1804,7 +1689,7 @@
     "description": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 74,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -3459,8 +3344,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3543,8 +3428,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3627,8 +3512,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3711,8 +3596,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3795,8 +3680,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3879,8 +3764,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -3963,8 +3848,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4057,8 +3942,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4161,8 +4046,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4265,8 +4150,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4369,8 +4254,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4473,8 +4358,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4577,8 +4462,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -4681,8 +4566,8 @@
     "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
     "section": "Combat",
     "element": "Grass",
-    "power": 30,
-    "cost": 13,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -5302,8 +5187,8 @@
     "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
     "section": "Combat",
     "element": "Water",
-    "power": 32,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -5417,8 +5302,8 @@
     "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
     "section": "Combat",
     "element": "Water",
-    "power": 32,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -5532,8 +5417,8 @@
     "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
     "section": "Combat",
     "element": "Water",
-    "power": 32,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -5647,8 +5532,8 @@
     "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
     "section": "Combat",
     "element": "Water",
-    "power": 32,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -7714,7 +7599,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -7808,7 +7693,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -7902,7 +7787,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -7996,7 +7881,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -8091,7 +7976,7 @@
     "description": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging.",
     "section": "Combat",
     "element": "Earth",
-    "power": 75,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -8111,7 +7996,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -8205,7 +8090,7 @@
     "description": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging.",
     "section": "Combat",
     "element": "Earth",
-    "power": 75,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -8225,7 +8110,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -8319,7 +8204,7 @@
     "description": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging.",
     "section": "Combat",
     "element": "Earth",
-    "power": 75,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -8339,7 +8224,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -8433,7 +8318,7 @@
     "description": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging.",
     "section": "Combat",
     "element": "Earth",
-    "power": 75,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -8453,7 +8338,7 @@
     "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
     "section": "Combat",
     "element": "Grass",
-    "power": 67,
+    "power": 80,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -11766,39 +11651,29 @@
    "regen": 78,
    "break": 91
   },
-  "image": "images/aniidex/renders/1032400.webp",
-  "head": "images/aniidex/heads/10324.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10324.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10324.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1032400.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "Wields the power of grass to attack targets from a distance.",
-    "section": "Innate",
-    "element": "Grass",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Phantom Opening",
+    "description": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Thorny Blessing",
     "description": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s.",
     "section": "Combat",
     "element": "Grass",
-    "power": 25,
+    "power": null,
     "cost": 30,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Blasting Roses",
-    "description": "Releases petals that track and attack the target. This skill gains 35% extra Crit Rate.",
-    "section": "Combat",
-    "element": "Grass",
-    "power": 40,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Healing Rose",
@@ -11808,7 +11683,7 @@
     "power": 40,
     "cost": 20,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Sparkling Rose",
@@ -11818,31 +11693,41 @@
     "power": 40,
     "cost": 20,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Prismana Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Blasting Roses",
+    "description": "Releases petals that track and attack the target. This skill gains 35% extra Crit Rate.",
+    "section": "Combat",
+    "element": "Grass",
+    "power": 40,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of grass to attack targets from a distance.",
+    "section": "Innate",
+    "element": "Grass",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Rose Garden",
-    "description": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage (+1.8% per 100 ATK, up to 84%) for 30s.",
+    "description": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage for 30s.",
     "section": "Innate",
     "element": "Grass",
     "power": 0,
     "cost": 0,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Phantom Opening",
-    "description": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -13634,8 +13519,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -13729,8 +13614,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -13823,8 +13708,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -13918,8 +13803,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -13963,82 +13848,10 @@
    "regen": 98,
    "break": 53
   },
-  "image": "images/aniidex/renders/1013300.webp",
-  "head": "images/aniidex/heads/10133.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10133.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10133.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1013300.mp4",
   "skills": [
-   {
-    "name": "ATK",
-    "description": "Wields the power of ice to attack targets at close range.",
-    "section": "Innate",
-    "element": "Ice",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Ice Strikes",
-    "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 55,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Frost Tail Strike",
-    "description": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage.",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 60,
-    "cost": 15,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Boomerang Blade",
-    "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 39,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Prismana Slash",
-    "description": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage.",
-    "section": "Combat",
-    "element": "Light",
-    "power": 55,
-    "cost": 20,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Nighttime Form"
-   },
-   {
-    "name": "Night Slash",
-    "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
-    "section": "Combat",
-    "element": "Dark",
-    "power": 55,
-    "cost": 20,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Nighttime Form"
-   },
-   {
-    "name": "Ice Tornado",
-    "description": "Turns into an icy tornado to continuously attack its targets.",
-    "section": "Innate",
-    "element": "Ice",
-    "power": 155,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
    {
     "name": "Hustle",
     "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
@@ -14047,7 +13860,7 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Biting Wind",
@@ -14057,10 +13870,81 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
+   },
+   {
+    "name": "Frost Tail Strike",
+    "description": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage.",
+    "section": "Combat",
+    "element": "Ice",
+    "power": 60,
+    "cost": 15,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Boomerang Blade",
+    "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+    "section": "Combat",
+    "element": "Ice",
+    "power": null,
+    "cost": null,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Prismana Slash",
+    "description": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage.",
+    "section": "Combat",
+    "element": "Light",
+    "power": 55,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Strikes",
+    "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+    "section": "Combat",
+    "element": "Ice",
+    "power": 55,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Night Slash",
+    "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+    "section": "Combat",
+    "element": "Dark",
+    "power": 55,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Tornado",
+    "description": "Turns into an icy tornado to continuously attack its targets.",
+    "section": "Innate",
+    "element": "Ice",
+    "power": 155,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of ice to attack targets at close range.",
+    "section": "Innate",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -14128,8 +14012,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -14809,7 +14693,7 @@
   "roles": [
    "break"
   ],
-  "description": "The oily fur on Squarrel’s fist-shaped big tail catches fire when rubbed. Anyone after its stash of fruit is in for a fiery punch.",
+  "description": "Squarrel that live by the sea love sailing with the fleet. The sea breeze curls their fur into sailor caps and neckerchiefs. They use their tails to help haul cargo at the docks. All that work has made their tails strong.",
   "stats": {
    "total": 455,
    "hp": 53,
@@ -14819,19 +14703,19 @@
    "regen": 77,
    "break": 94
   },
-  "image": "images/aniidex/renders/1051102.webp",
-  "head": "images/aniidex/heads/1051102.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051102.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1051102.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051102.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
-    "section": "Innate",
-    "element": "Fire",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Raging Fire",
+    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Fruit Shot",
@@ -14841,17 +14725,7 @@
     "power": 38,
     "cost": 15,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Heavy Tail Strike",
-    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 40,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Windfruit Toss",
@@ -14861,8 +14735,17 @@
     "power": 45,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Heavy Tail Strike",
+    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 40,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Shadow Fruit Shot",
@@ -14872,21 +14755,21 @@
     "power": 45,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
    },
    {
-    "name": "Raging Fire",
-    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+    "section": "Innate",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -15078,8 +14961,8 @@
     "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
     "section": "Combat",
     "element": "Fire",
-    "power": 85,
-    "cost": 30,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -15124,7 +15007,7 @@
   "roles": [
    "break"
   ],
-  "description": "With two fist-shaped tails, Squashel packs twice the punch. It can throw fruit hard enough to hit like a cannonball.",
+  "description": "Squashel that grow up by the sea spend years sailing with the fleet. Wind and waves toughen their tails, and their blows come as fast as a gust and hit like a wave. Good luck blocking one.",
   "stats": {
    "total": 548,
    "hp": 110,
@@ -15134,49 +15017,19 @@
    "regen": 88,
    "break": 108
   },
-  "image": "images/aniidex/heads/1051202.webp",
-  "head": "images/aniidex/heads/1051202.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1051202.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1051202.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1051202.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
-    "section": "Innate",
-    "element": "Fire",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Fruit Shot",
-    "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 38,
-    "cost": 15,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Heavy Tail Strike",
-    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 40,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Blazing Fist Barrage",
-    "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.\nPunch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
-    "section": "Combat",
-    "element": "Fire",
-    "power": 85,
-    "cost": 30,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Raging Fire",
+    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Shadow Fruit Shot",
@@ -15186,8 +15039,7 @@
     "power": 45,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
    },
    {
     "name": "Windfruit Toss",
@@ -15197,8 +15049,27 @@
     "power": 45,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Fruit Shot",
+    "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 38,
+    "cost": 15,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Heavy Tail Strike",
+    "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 40,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Emberfruit Toss",
@@ -15208,8 +15079,27 @@
     "power": 65,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Fist Barrage",
+    "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": null,
+    "cost": null,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+    "section": "Innate",
+    "element": "Fire",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Blazing Rush",
@@ -15219,20 +15109,11 @@
     "power": 209,
     "cost": 0,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Raging Fire",
-    "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -15329,8 +15210,8 @@
     "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
     "section": "Combat",
     "element": "Fire",
-    "power": 85,
-    "cost": 30,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -15454,8 +15335,8 @@
     "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
     "section": "Combat",
     "element": "Fire",
-    "power": 85,
-    "cost": 30,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -16053,7 +15934,7 @@
     "description": "Rolls continuously to ram targets while draining stamina. If cast near a water environment, absorbs water to increase BREAK Efficiency by 30% for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 18,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -16063,7 +15944,7 @@
     "description": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s.",
     "section": "Combat",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16157,7 +16038,7 @@
     "description": "Rolls continuously to ram targets while draining stamina. If cast near a water environment, absorbs water to increase BREAK Efficiency by 30% for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 18,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -16167,7 +16048,7 @@
     "description": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s.",
     "section": "Combat",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16261,7 +16142,7 @@
     "description": "Rolls continuously to ram targets while draining stamina. If cast near a water environment, absorbs water to increase BREAK Efficiency by 30% for 15s.",
     "section": "Combat",
     "element": "Water",
-    "power": 18,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -16271,7 +16152,7 @@
     "description": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s.",
     "section": "Combat",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16355,7 +16236,7 @@
     "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
     "section": "Combat",
     "element": "Water",
-    "power": 83,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16429,7 +16310,7 @@
     "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
     "section": "Combat",
     "element": "Water",
-    "power": 83,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16493,8 +16374,8 @@
     "description": "Gathers water and unleashes 3 consecutive slashes. Hitting the target with all slashes triggers an additional powerful slash. When near a water environment, absorbs water and empowers the slashes into water blade slashes, dealing additional damage equal to 30% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 70,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -16533,7 +16414,7 @@
     "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
     "section": "Combat",
     "element": "Water",
-    "power": 83,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16608,8 +16489,8 @@
     "description": "Gathers water and unleashes 3 consecutive slashes. Hitting the target with all slashes triggers an additional powerful slash. When near a water environment, absorbs water and empowers the slashes into water blade slashes, dealing additional damage equal to 30% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 70,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -16648,7 +16529,7 @@
     "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
     "section": "Combat",
     "element": "Water",
-    "power": 83,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -16723,8 +16604,8 @@
     "description": "Gathers water and unleashes 3 consecutive slashes. Hitting the target with all slashes triggers an additional powerful slash. When near a water environment, absorbs water and empowers the slashes into water blade slashes, dealing additional damage equal to 30% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 70,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -16763,7 +16644,7 @@
     "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
     "section": "Combat",
     "element": "Water",
-    "power": 83,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -17076,8 +16957,8 @@
     "description": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost.",
     "section": "Combat",
     "element": "Earth",
-    "power": 18,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -17104,132 +16985,6 @@
   ],
   "sources": [
    "wiki",
-   "aniidex"
-  ]
- },
- {
-  "id": "waleetle-prismana",
-  "name": "Waleetle",
-  "morphology": "Prismana Form",
-  "number": "057",
-  "region": "Breezy Plains",
-  "isBasic": false,
-  "stage": "Nova",
-  "elements": [
-   "Dark",
-   "Earth"
-  ],
-  "roles": [
-   "dps"
-  ],
-  "description": "They move backwards like their kin, but in a much fancier way.",
-  "stats": {
-   "total": 522,
-   "hp": 90,
-   "atk": 120,
-   "pdef": 80,
-   "mdef": 80,
-   "regen": 100,
-   "break": 52
-  },
-  "image": "images/aniidex/renders/1045302.webp",
-  "head": "images/aniidex/heads/1045302.webp",
-  "animation": null,
-  "skills": [
-   {
-    "name": "ATK",
-    "description": "Wields the power of earth to attack targets at close range.",
-    "section": "Innate",
-    "element": "Earth",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Mud Ball Slice",
-    "description": "Lifts a mud ball and rolls it at high speed, dealing damage to targets ahead.",
-    "section": "Combat",
-    "element": "Earth",
-    "power": 67,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Mud Ball Drift",
-    "description": "Spins around to deal damage to a target in front. Each hit increases damage by 8% for 20s, stacking up to 4 times.",
-    "section": "Combat",
-    "element": "Earth",
-    "power": 61,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Sandstorm Spin",
-    "description": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost.",
-    "section": "Combat",
-    "element": "Earth",
-    "power": 18,
-    "cost": 10,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Darkwheel Slash",
-    "description": "Lifts a mud ball and rolls it forward at high speed, dealing damage to enemies ahead and dealing 400% extra damage to shields.",
-    "section": "Combat",
-    "element": "Dark",
-    "power": 60,
-    "cost": 20,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
-   },
-   {
-    "name": "Ice Ball Cutting",
-    "description": "Raises the ice ball and rolls forward, dealing a large amount of damage.",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 67,
-    "cost": 20,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
-   },
-   {
-    "name": "Mudwheel Ashburst",
-    "description": "Fires a gigantic mud ball forward. It crushes the target, then explodes.",
-    "section": "Innate",
-    "element": "Earth",
-    "power": 195,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Hustle",
-    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   },
-   {
-    "name": "Overloaded Engine",
-    "description": "Moving and using skills builds [Overload Energy]. When fully charged, the next skill deals 40% extra damage and immediately brings [Sandstorm Spin] to maximum speed.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   }
-  ],
-  "sources": [
    "aniidex"
   ]
  },
@@ -17327,8 +17082,8 @@
     "description": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost.",
     "section": "Combat",
     "element": "Earth",
-    "power": 18,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -17421,7 +17176,7 @@
     "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 10,
+    "power": null,
     "cost": 40,
     "offensive": true,
     "source": "wiki"
@@ -17431,7 +17186,7 @@
     "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
     "section": "Combat",
     "element": "Earth",
-    "power": 10,
+    "power": null,
     "cost": 40,
     "offensive": true,
     "source": "wiki"
@@ -17526,7 +17281,7 @@
     "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 10,
+    "power": null,
     "cost": 40,
     "offensive": true,
     "source": "wiki"
@@ -17536,7 +17291,7 @@
     "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
     "section": "Combat",
     "element": "Earth",
-    "power": 10,
+    "power": null,
     "cost": 40,
     "offensive": true,
     "source": "wiki"
@@ -17620,7 +17375,7 @@
     "description": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 1,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -17704,7 +17459,7 @@
     "description": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 1,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -17724,7 +17479,7 @@
     "description": "Gains [Thunder Imprint]. While active, each hit against a target stores the damage dealt on the target. When the effect ends, all stored damage is dealt at once. Recasting the skill during this period triggers the stored damage early. Lasts 8s. If the target has 10 stacks of [Lightning Debuff], consumes them to deal an additional 100% damage.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 2,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -17819,7 +17574,7 @@
     "description": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 1,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -17839,7 +17594,7 @@
     "description": "Gains [Thunder Imprint]. While active, each hit against a target stores the damage dealt on the target. When the effect ends, all stored damage is dealt at once. Recasting the skill during this period triggers the stored damage early. Lasts 8s. If the target has 10 stacks of [Lightning Debuff], consumes them to deal an additional 100% damage.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 2,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -17943,8 +17698,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -17953,8 +17708,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18038,8 +17793,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18048,8 +17803,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18132,8 +17887,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18142,8 +17897,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18216,8 +17971,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18246,8 +18001,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18330,8 +18085,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18360,8 +18115,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18445,8 +18200,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18475,8 +18230,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18559,8 +18314,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18589,8 +18344,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18673,8 +18428,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18683,7 +18438,7 @@
     "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to 10 times. It can also ricochet to allies.",
     "section": "Combat",
     "element": "Dark",
-    "power": 55,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -18703,8 +18458,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18788,8 +18543,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18798,7 +18553,7 @@
     "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to 10 times. It can also ricochet to allies.",
     "section": "Combat",
     "element": "Dark",
-    "power": 55,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -18818,8 +18573,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18902,8 +18657,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Dark",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -18912,7 +18667,7 @@
     "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to 10 times. It can also ricochet to allies.",
     "section": "Combat",
     "element": "Dark",
-    "power": 55,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -18932,8 +18687,8 @@
     "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
     "section": "Combat",
     "element": "Ice",
-    "power": 45,
-    "cost": 15,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -19417,7 +19172,7 @@
   "roles": [
    "break"
   ],
-  "description": "Covered in hard armor, they look like tall statues when they stand still, as if standing guard over ancient treasures.",
+  "description": "Evolved from mountain-dwelling Helmwhelp, it relentlessly collects golden objects, longing to gild its entire body with splendid golden radiance.",
   "stats": {
    "total": 543,
    "hp": 104,
@@ -19427,60 +19182,10 @@
    "regen": 84,
    "break": 102
   },
-  "image": "images/aniidex/renders/1002301.webp",
-  "head": "images/aniidex/heads/1002301.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1002301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1002301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1002301.mp4",
   "skills": [
-   {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of wind to attack targets at close range.",
-    "section": "Innate",
-    "element": "Wind",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Wind Tackle",
-    "description": "Tackles and pushes small-sized targets. Increases own damage reduction by 15% for 10s.",
-    "section": "Combat",
-    "element": "Wind",
-    "power": 45,
-    "cost": 15,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Overcharged Claw Strike",
-    "description": "Claws a target, dealing damage.",
-    "section": "Combat",
-    "element": "Wind",
-    "power": 68,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Wind Counter",
-    "description": "Enters a defensive stance, increasing Damage Reduction by 30% and immediately counterattacking when hit. If attacked at the moment the skill is cast, additionally increases BREAK Efficiency by 20% for 10s and [stuns] the target for 1.5s.",
-    "section": "Combat",
-    "element": "Wind",
-    "power": 69,
-    "cost": 20,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Skyfall",
-    "description": "Flies up and dives down to hit the ground, dealing huge amount of damage.",
-    "section": "Innate",
-    "element": "Wind",
-    "power": 175,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
    {
     "name": "Bilateral",
     "description": "Enters Bilateral mode to see a different perspective.",
@@ -19489,7 +19194,7 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Counter Strike",
@@ -19499,10 +19204,61 @@
     "power": null,
     "cost": null,
     "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
+   },
+   {
+    "name": "Wind Tackle",
+    "description": "Tackles and pushes small-sized targets. Increases own damage reduction by 15% for 10s.",
+    "section": "Combat",
+    "element": "Wind",
+    "power": 45,
+    "cost": 15,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Wind Counter",
+    "description": "Enters a defensive stance, increasing Damage Reduction by 30% and immediately counterattacking when hit. If attacked at the moment the skill is cast, additionally increases BREAK Efficiency by 20% for 10s and [stuns] the target for 1.5s.",
+    "section": "Combat",
+    "element": "Wind",
+    "power": 69,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Overcharged Claw Strike",
+    "description": "Claws a target, dealing damage.",
+    "section": "Combat",
+    "element": "Wind",
+    "power": 68,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Skyfall",
+    "description": "Flies up and dives down to hit the ground, dealing huge amount of damage.",
+    "section": "Innate",
+    "element": "Wind",
+    "power": 175,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of wind to attack targets at close range.",
+    "section": "Innate",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -19569,7 +19325,7 @@
     "description": "Casts Flaming Claws at the target. A powerful claw strike can be cast again within 5s. Both 2 claw strikes can consume 2 stacks of [Fire Debuff] from the target to deal additional damage equal to 30% Might.",
     "section": "Combat",
     "element": "Fire",
-    "power": 45,
+    "power": null,
     "cost": 15,
     "offensive": true,
     "source": "wiki"
@@ -20071,8 +19827,8 @@
     "description": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit.",
     "section": "Combat",
     "element": "Fire",
-    "power": 35,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20176,8 +19932,8 @@
     "description": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit.",
     "section": "Combat",
     "element": "Fire",
-    "power": 35,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20291,8 +20047,8 @@
     "description": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit.",
     "section": "Combat",
     "element": "Fire",
-    "power": 35,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20637,8 +20393,8 @@
     "description": "Lowers its chassis and grips the ground. During this state, basic attacks are replaced with cannon fire that consumes EP and deals AoE damage.",
     "section": "Combat",
     "element": "Earth",
-    "power": 35,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20647,7 +20403,7 @@
     "description": "Launches Cozite to hover around itself. When a party member uses a Skill or Ultimate, Cozite performs a coordinated attack. Lasts 15s.",
     "section": "Combat",
     "element": "Earth",
-    "power": 10,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -20741,8 +20497,8 @@
     "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 20,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20825,8 +20581,8 @@
     "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 20,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -20870,19 +20626,39 @@
    "regen": 90,
    "break": 50
   },
-  "image": "images/aniidex/renders/1014300.webp",
-  "head": "images/aniidex/heads/10143.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10143.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10143.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1014300.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "Wields the power of lightning to attack targets from a distance.",
-    "section": "Innate",
-    "element": "Lightning",
-    "power": 6,
-    "cost": 0,
+    "name": "Glow",
+    "description": "Emits light from above to illuminate surroundings.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Arc Surge",
+    "description": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost for 20s.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Healing Impact",
+    "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
+    "section": "Combat",
+    "element": "Light",
+    "power": null,
+    "cost": null,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Swift Retreat",
@@ -20892,82 +20668,61 @@
     "power": 53,
     "cost": 20,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Lightning Discharge",
-    "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
-    "section": "Combat",
-    "element": "Lightning",
-    "power": 20,
-    "cost": 10,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Lightning Surge",
-    "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 27% (+2.6% per 100 ATK, up to 49%), and their BREAK efficiency increases by 16% (+1.5% per 100 ATK, up to 28%) for 20s.",
-    "section": "Combat",
-    "element": "Lightning",
-    "power": 0,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Healing Impact",
-    "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
-    "section": "Combat",
-    "element": "Light",
-    "power": 15,
-    "cost": 10,
-    "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Prismana Form"
+    "source": "wiki"
    },
    {
     "name": "Water Rush",
     "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
     "section": "Combat",
     "element": "Water",
-    "power": 15,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Prismana Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Discharge",
+    "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
+    "section": "Combat",
+    "element": "Lightning",
+    "power": null,
+    "cost": null,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Lightning Surge",
+    "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 28%, and their BREAK efficiency increases by 16% for 20s.",
+    "section": "Combat",
+    "element": "Lightning",
+    "power": 0,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Self-Destruction",
-    "description": "Continuously increases its voltage and eventually triggers an explosion, dealing wide-area damage and creating an electric field underfoot. Inside the field, Lightning Elemental Boost increases by 20% (+1.9% per 100 ATK, up to 35%) for 30s.",
+    "description": "Continuously increases its voltage and eventually triggers an explosion, dealing wide-area damage and creating an electric field underfoot. Inside the field, Lightning Elemental Boost increases by 20% for 30s.",
     "section": "Innate",
     "element": "Lightning",
     "power": 80,
     "cost": 0,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
-    "name": "Glow",
-    "description": "Emits light from above to illuminate surroundings.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   },
-   {
-    "name": "Arc Surge",
-    "description": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost (+1.1% per 100 ATK, up to 21%) for 20s.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "name": "ATK",
+    "description": "Wields the power of lightning to attack targets from a distance.",
+    "section": "Innate",
+    "element": "Lightning",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -21025,8 +20780,8 @@
     "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
     "section": "Combat",
     "element": "Light",
-    "power": 15,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21045,8 +20800,8 @@
     "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
     "section": "Combat",
     "element": "Water",
-    "power": 15,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21055,8 +20810,8 @@
     "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 20,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21150,8 +20905,8 @@
     "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
     "section": "Combat",
     "element": "Light",
-    "power": 15,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21170,8 +20925,8 @@
     "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
     "section": "Combat",
     "element": "Water",
-    "power": 15,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21180,8 +20935,8 @@
     "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 20,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21504,6 +21259,121 @@
   ]
  },
  {
+  "id": "inferlupa-prismana",
+  "name": "Inferlupa",
+  "morphology": "Prismana Form",
+  "number": "004",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "Nova",
+  "elements": [
+   "Fire",
+   "Dark"
+  ],
+  "roles": [
+   "break"
+  ],
+  "description": "Driven by Prismana, the flames of vengeance burn ever more fiercely, scorching Inferlupa’s body. The drifting soul-heads at its side let out frenzied howls, releasing a chilling aura of overwhelming pressure that strikes fear into the heart.",
+  "stats": {
+   "total": 541,
+   "hp": 95,
+   "atk": 89,
+   "pdef": 70,
+   "mdef": 80,
+   "regen": 99,
+   "break": 108
+  },
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1005503.png",
+  "head": "images/aniidex/heads/1005503.webp",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1005503.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Full Energy",
+    "description": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill. Damage dealt by that skill is treated as basic attack damage.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Blazing Wolf Assault",
+    "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone that gains [Super Armor] for 10s while in the [Full Energy] state.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 60,
+    "cost": 15,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Hunting Pack",
+    "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone while in the [Full Energy] state.",
+    "section": "Combat",
+    "element": "Dark",
+    "power": 60,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Crossfire",
+    "description": "Fires a flame ray that penetrates targets and deals up to 9 hits of damage. While [Full Energy] is active, Might increases by 45%.",
+    "section": "Combat",
+    "element": "Fire",
+    "power": 65,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Unbroken Flameruff Spirit",
+    "description": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times.",
+    "section": "Combat",
+    "element": "Dark",
+    "power": null,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of darkness to attack targets at close range.",
+    "section": "Innate",
+    "element": "Dark",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Wolfpack Onslaught",
+    "description": "Summons a soul clone to perform a forward Tackle. Upon hitting a target, it explodes, dealing damage.",
+    "section": "Innate",
+    "element": "Dark",
+    "power": 194,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki",
+   "aniidex"
+  ]
+ },
+ {
   "id": "melloblum-prismana",
   "name": "Melloblum",
   "morphology": "Prismana Form",
@@ -21547,7 +21417,7 @@
     "description": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s.",
     "section": "Combat",
     "element": "Grass",
-    "power": 25,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -21672,8 +21542,8 @@
     "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
     "section": "Combat",
     "element": "Ice",
-    "power": 39,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -21722,6 +21592,131 @@
     "description": "Wields the power of ice to attack targets at close range.",
     "section": "Innate",
     "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   }
+  ],
+  "sources": [
+   "wiki",
+   "aniidex"
+  ]
+ },
+ {
+  "id": "waleetle-prismana",
+  "name": "Waleetle",
+  "morphology": "Prismana Form",
+  "number": "057",
+  "region": "Season 1 Keepsakes",
+  "isBasic": false,
+  "stage": "Nova",
+  "elements": [
+   "Dark",
+   "Earth"
+  ],
+  "roles": [
+   "dps"
+  ],
+  "description": "After absorbing Prismatic Energy, Waleetle’s instinct for top speed erupts into flame, burning its mud ball into blistering lava. When it dashes, the roar shakes the air and firelight surges, as if it’s about to crush everything ahead.",
+  "stats": {
+   "total": 522,
+   "hp": 90,
+   "atk": 120,
+   "pdef": 80,
+   "mdef": 80,
+   "regen": 100,
+   "break": 52
+  },
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1045302.png",
+  "head": "images/aniidex/heads/1045302.webp",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1045302.mp4",
+  "skills": [
+   {
+    "name": "Hustle",
+    "description": "Enters the Hustle state to move at high speed by continuously consuming stamina.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Overloaded Engine",
+    "description": "Moving and using skills builds [Overload Energy]. When fully charged, the next skill deals 40% extra damage and immediately brings [Sandstorm Spin] to maximum speed.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Darkwheel Slash",
+    "description": "Lifts a mud ball and rolls it forward at high speed, dealing damage to enemies ahead and dealing 400% extra damage to shields.",
+    "section": "Combat",
+    "element": "Dark",
+    "power": 60,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Ice Ball Cutting",
+    "description": "Raises the ice ball and rolls forward, dealing a large amount of damage.",
+    "section": "Combat",
+    "element": "Ice",
+    "power": 67,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Mud Ball Slice",
+    "description": "Lifts a mud ball and rolls it at high speed, dealing damage to targets ahead.",
+    "section": "Combat",
+    "element": "Earth",
+    "power": 67,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Mud Ball Drift",
+    "description": "Spins around to deal damage to a target in front. Each hit increases damage by 8% for 20s, stacking up to 4 times.",
+    "section": "Combat",
+    "element": "Earth",
+    "power": 61,
+    "cost": 20,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Sandstorm Spin",
+    "description": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost.",
+    "section": "Combat",
+    "element": "Earth",
+    "power": null,
+    "cost": null,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Mudwheel Ashburst",
+    "description": "Fires a gigantic mud ball forward. It crushes the target, then explodes.",
+    "section": "Innate",
+    "element": "Earth",
+    "power": 195,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "Wields the power of earth to attack targets at close range.",
+    "section": "Innate",
+    "element": "Earth",
     "power": 6,
     "cost": 0,
     "offensive": true,
@@ -21797,7 +21792,7 @@
     "description": "Casts Flaming Claws at the target. A powerful claw strike can be cast again within 5s. Both 2 claw strikes can consume 2 stacks of [Fire Debuff] from the target to deal additional damage equal to 30% Might.",
     "section": "Combat",
     "element": "Fire",
-    "power": 45,
+    "power": null,
     "cost": 15,
     "offensive": true,
     "source": "wiki"
@@ -22151,7 +22146,7 @@
     "description": "Expands [Queen’s Domain]. When the Wind-type Aniimo switched in uses a skill, it triggers the domain, dealing damage to targets within range. The trigger interval is no less than 0.5s, and the domain lasts 20s.",
     "section": "Combat",
     "element": "Wind",
-    "power": 5,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -22306,7 +22301,7 @@
     "description": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times.",
     "section": "Innate",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -22371,7 +22366,7 @@
     "description": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus.",
     "section": "Combat",
     "element": "Dark",
-    "power": 104,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -22653,8 +22648,8 @@
     "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 35,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -22768,8 +22763,8 @@
     "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 35,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -22883,7 +22878,7 @@
     "description": "Gathers lightning power and dashes toward the target. Hold to charge and release; at full charge, the attack range increases and damage is increased by 50%, and also inflicts [Paralysis] for 6s. In the [Elastic Burst] state, releasing without charging will also inflict [Paralysis].",
     "section": "Combat",
     "element": "Lightning",
-    "power": 58,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -22903,7 +22898,7 @@
     "description": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might.",
     "section": "Combat",
     "element": "Wind",
-    "power": 35,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -23216,8 +23211,8 @@
     "description": "Channels lightning energy into the caster’s foreclaws to deal damage to enemies in a large area ahead; can be cast twice in a row. Hitting a target grants 8 stacks of [Thunderstorm]. While in the [Overcharge] state, this skill is treated as Basic Attack Damage.",
     "section": "Combat",
     "element": "Lightning",
-    "power": 70,
-    "cost": 20,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -24190,7 +24185,7 @@
     "description": "Unleashes wind blades to deal damage to the target. After charging, can fire four additional wind blades. Each hit reduces the target’s Energy recovery rate by 4.8%, stacking up to 5 times and lasting for 10s.",
     "section": "Combat",
     "element": "Wind",
-    "power": 14,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -24245,39 +24240,39 @@
    "regen": 89,
    "break": 42
   },
-  "image": "images/aniidex/renders/1065100.webp",
-  "head": "images/aniidex/heads/10651.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10651.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10651.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1065100.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "Wields the power of water to attack targets from a distance.",
-    "section": "Innate",
-    "element": "Water",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Water Spray",
+    "description": "Sprays water continuously.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
-    "name": "Whirlpool Dewdrop",
-    "description": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s.",
-    "section": "Combat",
-    "element": "Water",
-    "power": 20,
-    "cost": 10,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Dewtide Surge",
+    "description": "When a Water Aniimo on the Party deals Damage to a target with 10 or more stacks of  Elemental Debuff, each stack of Water Elemental Debuff grants 1.2% Water Elemental Boost. Also permanently grants self 20 stacks of  [Water Elemental Debuff] .",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Current Jet",
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Iceburst Droplet",
@@ -24287,8 +24282,17 @@
     "power": 20,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Coastal Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Whirlpool Dewdrop",
+    "description": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s.",
+    "section": "Combat",
+    "element": "Water",
+    "power": 20,
+    "cost": 10,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Rapids Dewdrop",
@@ -24298,8 +24302,7 @@
     "power": 20,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Coastal Form"
+    "source": "wiki"
    },
    {
     "name": "Darktide Dewdrop",
@@ -24309,31 +24312,21 @@
     "power": 20,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Coastal Form"
+    "source": "wiki"
    },
    {
-    "name": "Water Spray",
-    "description": "Sprays water continuously.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   },
-   {
-    "name": "Dewtide Surge",
-    "description": "When a Water Aniimo on the Party deals Damage to a target with 10 or more stacks of  Elemental Debuff, each stack of Water Elemental Debuff grants 1.2% Water Elemental Boost (+0.11% per 100 ATK, up to 2.1%). Also permanently grants self 20 stacks of  [Water Elemental Debuff] .",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -24391,8 +24384,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -24506,8 +24499,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -24620,8 +24613,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -24734,8 +24727,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -24869,8 +24862,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -25004,8 +24997,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -25138,8 +25131,8 @@
     "description": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might.",
     "section": "Combat",
     "element": "Water",
-    "power": 25,
-    "cost": 10,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -27119,8 +27112,8 @@
     "description": "Rapidly throws Sweet Blobs at the target with wild enthusiasm. Tap the skill button again to end early.",
     "section": "Combat",
     "element": "Ice",
-    "power": 48,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -27234,8 +27227,8 @@
     "description": "Rapidly throws Sweet Blobs at the target with wild enthusiasm. Tap the skill button again to end early.",
     "section": "Combat",
     "element": "Ice",
-    "power": 48,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -27348,8 +27341,8 @@
     "description": "Rapidly throws Sweet Blobs at the target with wild enthusiasm. Tap the skill button again to end early.",
     "section": "Combat",
     "element": "Ice",
-    "power": 48,
-    "cost": 0,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
@@ -27452,7 +27445,7 @@
     "description": "Applies an inheritable [Sugarfish Wave] to the caster for 30s. With [Sugarfish Wave], casting skills will summon a small Sugarfish to rush the target, dealing damage and applying 2 stacks of [Ice Debuff]. This can trigger once every 2s, up to 6 fish.",
     "section": "Combat",
     "element": "Ice",
-    "power": 25,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -27557,7 +27550,7 @@
     "description": "Applies an inheritable [Sugarfish Wave] to the caster for 30s. With [Sugarfish Wave], casting skills will summon a small Sugarfish to rush the target, dealing damage and applying 2 stacks of [Ice Debuff]. This can trigger once every 2s, up to 6 fish.",
     "section": "Combat",
     "element": "Ice",
-    "power": 25,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -28646,7 +28639,7 @@
   "roles": [
    "break"
   ],
-  "description": "A burly powerhouse with exceptional strength but none of the brute attitude, it’s gentle at heart and meticulous in action. It patrols tirelessly around the hive, day and night, protecting the swarm.",
+  "description": "Buffby in the valley eat so much sweet pollen that sugar builds up in their fur, growing as soft and fluffy as cotton candy.",
   "stats": {
    "total": 542,
    "hp": 126,
@@ -28656,29 +28649,19 @@
    "regen": 73,
    "break": 103
   },
-  "image": "images/aniidex/heads/1061301.webp",
-  "head": "images/aniidex/heads/1061301.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1061301.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_1061301.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1061301.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of wind to attack targets at close range.",
-    "section": "Innate",
-    "element": "Wind",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Mighty Boulder Toss",
-    "description": "Picks up a massive boulder and slams it into the target, dealing massive damage.",
-    "section": "Combat",
-    "element": "Wind",
-    "power": 95,
-    "cost": 30,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Honeydew Hauling",
+    "description": "Hitting a target with a skill generates Honeydew that only the caster can pick up. Picking it up restores 4 Energy. After picking up 4 of them, Break Damage dealt is increased by 70%. However, using skills additionally costs 10 Energy, and hits will no longer generate [Honeydew]. These effects last 8s.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Bee-Powered Tackle",
@@ -28688,7 +28671,17 @@
     "power": 25,
     "cost": 10,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
+   },
+   {
+    "name": "Mighty Boulder Toss",
+    "description": "Picks up a massive boulder and slams it into the target, dealing massive damage.",
+    "section": "Combat",
+    "element": "Wind",
+    "power": 95,
+    "cost": 30,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Majestic Stance",
@@ -28698,7 +28691,7 @@
     "power": 20,
     "cost": 20,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Raging Tide Ram",
@@ -28708,8 +28701,7 @@
     "power": 15,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
    },
    {
     "name": "Gale Force",
@@ -28719,8 +28711,17 @@
     "power": 20,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Basic Form"
+    "source": "wiki"
+   },
+   {
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of wind to attack targets at close range.",
+    "section": "Innate",
+    "element": "Wind",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Super Mega Spin-Bee",
@@ -28730,20 +28731,11 @@
     "power": 150,
     "cost": 0,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Honeydew Hauling",
-    "description": "Hitting a target with a skill generates Honeydew that only the caster can pick up. Picking it up restores 4 Energy. After picking up 4 of them, Break Damage dealt is increased by 70%. However, using skills additionally costs 10 Energy, and hits will no longer generate [Honeydew]. These effects last 8s.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -28800,7 +28792,7 @@
     "description": "Expands [Queen’s Domain]. When the Wind-type Aniimo switched in uses a skill, it triggers the domain, dealing damage to targets within range. The trigger interval is no less than 0.5s, and the domain lasts 20s.",
     "section": "Combat",
     "element": "Wind",
-    "power": 5,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -29207,7 +29199,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29217,7 +29209,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29227,7 +29219,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29292,7 +29284,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29302,7 +29294,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29312,7 +29304,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29377,7 +29369,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29387,7 +29379,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29397,7 +29389,7 @@
     "description": "Compresses the arm springs to charge up, and then throws 3 punches. Each hit triggers its trait effect. After charging, increases the caster’s attack range and Might by 30%, and each hit restores 3% of max HP. The first and second charged attacks knock targets back; if the third charged attack hits, the caster dashes forward.",
     "section": "Combat",
     "element": "Water",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29417,7 +29409,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29427,7 +29419,7 @@
     "description": "Swings the pincer arm to charge, then slams the ground to attack enemies in front. On hit, [slows] the target by 30% for 5s. Consumes 5 stacks of [Ice Debuff] on the target to additionally inflict [Freeze] for 3s. Charging increases the attack range and Might by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29502,7 +29494,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29512,7 +29504,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29522,7 +29514,7 @@
     "description": "Compresses the arm springs to charge up, and then throws 3 punches. Each hit triggers its trait effect. After charging, increases the caster’s attack range and Might by 30%, and each hit restores 3% of max HP. The first and second charged attacks knock targets back; if the third charged attack hits, the caster dashes forward.",
     "section": "Combat",
     "element": "Water",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29542,7 +29534,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29552,7 +29544,7 @@
     "description": "Swings the pincer arm to charge, then slams the ground to attack enemies in front. On hit, [slows] the target by 30% for 5s. Consumes 5 stacks of [Ice Debuff] on the target to additionally inflict [Freeze] for 3s. Charging increases the attack range and Might by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29627,7 +29619,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29637,7 +29629,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29647,7 +29639,7 @@
     "description": "Compresses the arm springs to charge up, and then throws 3 punches. Each hit triggers its trait effect. After charging, increases the caster’s attack range and Might by 30%, and each hit restores 3% of max HP. The first and second charged attacks knock targets back; if the third charged attack hits, the caster dashes forward.",
     "section": "Combat",
     "element": "Water",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29667,7 +29659,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29677,7 +29669,7 @@
     "description": "Swings the pincer arm to charge, then slams the ground to attack enemies in front. On hit, [slows] the target by 30% for 5s. Consumes 5 stacks of [Ice Debuff] on the target to additionally inflict [Freeze] for 3s. Charging increases the attack range and Might by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29752,7 +29744,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. On first hit, inflicts Stunned for 3s. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Earth",
-    "power": 30,
+    "power": null,
     "cost": 10,
     "offensive": true,
     "source": "wiki"
@@ -29762,7 +29754,7 @@
     "description": "Tenses up the pincer arms to charge, then throws a flurry of punches forward; can move while attacking. Deals extra damage equal to 20% Might to targets with more than 5 stacks of [Ice Debuff]. Charging increases the attack range, and the number of attacks by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 66,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29772,7 +29764,7 @@
     "description": "Compresses the arm springs to charge up, and then throws 3 punches. Each hit triggers its trait effect. After charging, increases the caster’s attack range and Might by 30%, and each hit restores 3% of max HP. The first and second charged attacks knock targets back; if the third charged attack hits, the caster dashes forward.",
     "section": "Combat",
     "element": "Water",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29792,7 +29784,7 @@
     "description": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit can trigger the trait effect. Charging increases the attack range and Might by 30%. The 1st and 2nd charged attacks knock the target back; after the 3rd charged attack hits, dashes forward.",
     "section": "Combat",
     "element": "Ice",
-    "power": 62,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -29802,7 +29794,7 @@
     "description": "Swings the pincer arm to charge, then slams the ground to attack enemies in front. On hit, [slows] the target by 30% for 5s. Consumes 5 stacks of [Ice Debuff] on the target to additionally inflict [Freeze] for 3s. Charging increases the attack range and Might by 30%.",
     "section": "Combat",
     "element": "Ice",
-    "power": 40,
+    "power": null,
     "cost": 20,
     "offensive": true,
     "source": "wiki"
@@ -30105,7 +30097,7 @@
     "description": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times.",
     "section": "Innate",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -30220,7 +30212,7 @@
     "description": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times.",
     "section": "Innate",
     "element": "Water",
-    "power": 30,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -30284,7 +30276,7 @@
     "description": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus.",
     "section": "Combat",
     "element": "Dark",
-    "power": 104,
+    "power": null,
     "cost": 30,
     "offensive": true,
     "source": "wiki"
@@ -30966,19 +30958,29 @@
    "regen": 105,
    "break": 50
   },
-  "image": "images/aniidex/renders/1046300.webp",
-  "head": "images/aniidex/heads/10463.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10463.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10463.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1046300.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "(BREAK) Wields the power of ice to attack targets at close range.",
-    "section": "Innate",
-    "element": "Ice",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Head Hammer",
+    "description": "Uses Head Hammer to unleash a shock wave.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Current",
+    "description": "Increases Energy Regen Rate by 24% for shielded Ice-type allies.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Slam Shut",
@@ -30988,27 +30990,7 @@
     "power": 40,
     "cost": 15,
     "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Tusks First",
-    "description": "Charges toward the target, knocking back enemies along the way and dealing damage. The charge grants Wave Surge, empowering other skills when chained together.",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 30,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
-   },
-   {
-    "name": "Cold Snap",
-    "description": "Sweeps out a ring of ice and shatters it to deal damage. While Wave Surge is active, the skill also grants a shield equal to 10% of Max HP for 15s and restores 16 additional Energy (+1.6 per 100 REGEN, up to 24).",
-    "section": "Combat",
-    "element": "Ice",
-    "power": 30,
-    "cost": 15,
-    "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Sand Surge",
@@ -31018,8 +31000,7 @@
     "power": 10,
     "cost": 0,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Prismana Form"
+    "source": "wiki"
    },
    {
     "name": "Silence Falls",
@@ -31029,41 +31010,51 @@
     "power": 30,
     "cost": 15,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Prismana Form"
+    "source": "wiki"
+   },
+   {
+    "name": "Cold Snap",
+    "description": "Sweeps out a ring of ice and shatters it to deal damage. While Wave Surge is active, the skill also grants a shield equal to 10% of Max HP for 15s and restores 16 additional Energy.",
+    "section": "Combat",
+    "element": "Ice",
+    "power": 30,
+    "cost": 15,
+    "offensive": true,
+    "source": "wiki"
+   },
+   {
+    "name": "Tusks First",
+    "description": "Charges toward the target, knocking back enemies along the way and dealing damage. The charge grants Wave Surge, empowering other skills when chained together.",
+    "section": "Combat",
+    "element": "Ice",
+    "power": 30,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
     "name": "Weather the Storm",
-    "description": "Grants all allies a shield equal to 15% of the caster's Max HP for 20s, and immediately restores 16 Energy (+1.6 per 100 REGEN, up to 24).",
+    "description": "Grants all allies a shield equal to 15% of the caster's Max HP for 20s, and immediately restores 16 Energy.",
     "section": "Innate",
     "element": "Ice",
     "power": 0,
     "cost": 0,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
-    "name": "Head Hammer",
-    "description": "Uses Head Hammer to unleash a shock wave.",
-    "section": "Mobility",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
-   },
-   {
-    "name": "Cold Current",
-    "description": "Increases Energy Regen Rate by 24% (+2.4% per 100 REGEN, up to 36%) for shielded Ice-type allies.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "name": "ATK",
+    "description": "(BREAK) Wields the power of ice to attack targets at close range.",
+    "section": "Innate",
+    "element": "Ice",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -31340,29 +31331,29 @@
    "regen": 86,
    "break": 40
   },
-  "image": "images/aniidex/renders/1064100.webp",
-  "head": "images/aniidex/heads/10641.webp",
-  "animation": null,
+  "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10641.png",
+  "head": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_PetHead_10641.png",
+  "animation": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/newVFX/1064100.mp4",
   "skills": [
    {
-    "name": "ATK",
-    "description": "Wields the power of water to attack targets from a distance.",
-    "section": "Innate",
-    "element": "Water",
-    "power": 6,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Rewind",
+    "description": "Rewinds the scene in the area around you back to the past.",
+    "section": "Mobility",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
-    "name": "Call and Response",
-    "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
-    "section": "Combat",
-    "element": "Water",
-    "power": 20,
-    "cost": 0,
-    "offensive": true,
-    "source": "aniidex"
+    "name": "Tidal Echo",
+    "description": "When a Water-type ally in the party lands a critical hit, Tempelody gains 1 Wavenotes, up to 6. Each time Tempelody hits with a skill, it spends 2 Wavenotes to recover 9.6 Energy, up to 3 times per cast.",
+    "section": "Trait",
+    "element": null,
+    "power": null,
+    "cost": null,
+    "offensive": false,
+    "source": "wiki"
    },
    {
     "name": "Undertow",
@@ -31372,7 +31363,7 @@
     "power": 27,
     "cost": 10,
     "offensive": true,
-    "source": "aniidex"
+    "source": "wiki"
    },
    {
     "name": "Breaking Wave",
@@ -31382,31 +31373,31 @@
     "power": 27,
     "cost": 10,
     "offensive": true,
-    "source": "wiki",
-    "sharedFrom": "Coraldune Form"
+    "source": "wiki"
    },
    {
-    "name": "Rewind",
-    "description": "Rewinds the scene in the area around you back to the past.",
-    "section": "Mobility",
-    "element": null,
+    "name": "Call and Response",
+    "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
+    "section": "Combat",
+    "element": "Water",
     "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    },
    {
-    "name": "Tidal Echo",
-    "description": "When a Water-type ally in the party lands a critical hit, Tempelody gains 1 Wavenotes, up to 6. Each time Tempelody hits with a skill, it spends 2 Wavenotes to recover 9.6 Energy (+0.96 per 100 REGEN, up to 14.4), up to 3 times per cast.",
-    "section": "Trait",
-    "element": null,
-    "power": null,
-    "cost": null,
-    "offensive": false,
-    "source": "aniidex"
+    "name": "ATK",
+    "description": "Wields the power of water to attack targets from a distance.",
+    "section": "Innate",
+    "element": "Water",
+    "power": 6,
+    "cost": 0,
+    "offensive": true,
+    "source": "wiki"
    }
   ],
   "sources": [
+   "wiki",
    "aniidex"
   ]
  },
@@ -31483,7 +31474,7 @@
     "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
     "section": "Combat",
     "element": "Water",
-    "power": 20,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -31577,7 +31568,7 @@
     "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
     "section": "Combat",
     "element": "Water",
-    "power": 20,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -31691,7 +31682,7 @@
     "description": "Summons a musical note that bounces between the caster and the target. It deals damage when it hits the target and restores HP equal to 2% of the caster's Max HP when it bounces back. The note can make up to 3 round trips.",
     "section": "Combat",
     "element": "Water",
-    "power": 20,
+    "power": null,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -33077,7 +33068,7 @@
     "description": "Summon 3 Tressix Goons to attack the target. For the next 15s, the minions periodically release Coin Swipe, dealing damage to targets hit and causing them to drop Gold Coins. Each minion automatically picks up the nearest Gold Coin and turns it in, granting the Stashix a Break Efficiency bonus through Gold Rush.",
     "section": "Innate",
     "element": "Earth",
-    "power": 12,
+    "power": 150,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -33202,7 +33193,7 @@
     "description": "Summon 3 Tressix Goons to attack the target. For the next 15s, the minions periodically release Coin Swipe, dealing damage to targets hit and causing them to drop Gold Coins. Each minion automatically picks up the nearest Gold Coin and turns it in, granting the Stashix a Break Efficiency bonus through Gold Rush.",
     "section": "Innate",
     "element": "Earth",
-    "power": 12,
+    "power": 150,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -33327,7 +33318,7 @@
     "description": "Summon 3 Tressix Goons to attack the target. For the next 15s, the minions periodically release Coin Swipe, dealing damage to targets hit and causing them to drop Gold Coins. Each minion automatically picks up the nearest Gold Coin and turns it in, granting the Stashix a Break Efficiency bonus through Gold Rush.",
     "section": "Innate",
     "element": "Earth",
-    "power": 12,
+    "power": 150,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -33912,7 +33903,7 @@
     "description": "Summon 3 Tressix Goons to attack the target. For the next 15s, the minions periodically release Coin Swipe, dealing damage to targets hit and causing them to drop Gold Coins. Each minion automatically picks up the nearest Gold Coin and turns it in, granting the Stashix a Break Efficiency bonus through Gold Rush.",
     "section": "Innate",
     "element": "Earth",
-    "power": 12,
+    "power": 150,
     "cost": 0,
     "offensive": true,
     "source": "wiki"
@@ -34289,8 +34280,8 @@
     "description": "Deals Water damage, immediately gains 2Note, and empowers the next 2 basic attack(s). Each hit from an empowered basic attack grants 1 Note. After accumulating 4 Note, this skill is enhanced into Slow the Tempo, dealing damage to all targets in range that is guaranteed to crit.",
     "section": "Combat",
     "element": "Water",
-    "power": 70,
-    "cost": 30,
+    "power": null,
+    "cost": null,
     "offensive": true,
     "source": "wiki"
    },
